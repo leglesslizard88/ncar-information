@@ -1,6 +1,157 @@
 [
   {
-    "name": "Barney",
+    "name": "Wyddfa",
+    "url": "https://ncar.org.uk/animals/wyddfa/",
+    "image": "https://ncar.org.uk/wp-content/uploads/2026/11/IMG_2607.jpeg",
+    "status": null,
+    "age": "6 months old",
+    "sex": "Male",
+    "breed": "Collie x Staffie",
+    "notes": [
+      "can live with older children",
+      "friendly with strangers"
+    ],
+    "description": [
+      "Wyddfa is a very handsome boy who arrived with us a few weeks ago with his siblings due to them being an accidental litter – we quickly discovered that they were unwell when they arrived and required a lot of care at the start – but they are all now well enough to find forever homes, five of his siblings are already settled in their new homes and are doing really well so we hope his turn comes along soon too. We will chat to successful candidates further about the illness they had and the care needed in his next home.",
+      "He is a bright, clever and very sweet boy who has masses of potential to be a great companion. Sadly due to his poor start he has missed out on a normal puppyhood so he is looking for a home with owners who have plenty of time to dedicate to his ongoing training and socialisation and the ability to get him out and about learning about the world, helping him adjust and grow in confidence over time. He has not lived in a house before and will require all of the relevant training including house training. Despite his poor start he is a confident lad who has taken everything in his stride so far!Wyddfa is very food motivated which will aid in his training. He is a very sweet boy who checks in with you often and wants to please.",
+      "He is a mix of active breeds so will require owners who will provide him with mental stimulation alongside physical exercise to keep him satisfied. Whilst he is young, and as he grows into an adolescent he will need to not be left alone for long periods and have the time he is left alone for built up gradually. Wyddfa will also need a secure garden for play time and to aid in his house training.",
+      "Wyddfa is looking for a home with older sensible teenagers and as the only pet in the home.",
+      "Please send in an application form for Wyddfa if you feel you can offer the home that he needs in order to thrive 🙂"
+    ]
+  },
+  {
+    "name": "Tryfan",
+    "url": "https://ncar.org.uk/animals/tryfan/",
+    "image": "https://ncar.org.uk/wp-content/uploads/2026/11/IMG_1638.jpeg",
+    "status": null,
+    "age": "6 months old",
+    "sex": "Male",
+    "breed": "Collie x Staffie",
+    "notes": [
+      "can live with older children",
+      "friendly with strangers"
+    ],
+    "description": [
+      "Tryfan arrived with us a few weeks ago with his siblings due to them being an accidental litter – we quickly discovered that they were unwell when they arrived and required a lot of care at the start – but they are all now well enough to find forever homes, five of his siblings are already settled in their new homes and are doing really well so we hope his turn comes along soon too. We will chat to successful candidates further about the illness they had and the care needed in his next home.",
+      "He is a bright, clever and very sweet boy who has masses of potential to be a great companion. Sadly due to his poor start he has missed out on a normal puppyhood so he is looking for a home with owners who have plenty of time to dedicate to his ongoing training and socialisation and the ability to get him out and about learning about the world, helping him adjust and grow in confidence over time. He has not lived in a house before and will require all of the relevant training including house training. Despite his poor start he is a confident lad who has taken everything in his stride so far!Tryfan is very food motivated which will aid in his training and also loves toys, especially teddies!",
+      "He is a mix of active breeds so will require owners who will provide him with mental stimulation alongside physical exercise to keep him satisfied. Whilst he is young, and as he grows into an adolescent he will need to not be left alone for long periods and have the time he is left alone for built up gradually. Tryfan will also need a secure garden for play time and to aid in his house training.",
+      "Tryfan is looking for a home with older sensible teenagers and as the only pet in the home. We will continue to work with Tryfan on his socialisation and manners whilst he is with us, but he really will thrive once out of kennels and in a calm stable home environment.",
+      "Please send in an application form for Tryfan if you feel you can offer the home that he needs in order to thrive 🙂"
+    ]
+  },
+  {
+    "name": "Cadair",
+    "url": "https://ncar.org.uk/animals/cadair/",
+    "image": "https://ncar.org.uk/wp-content/uploads/2026/11/IMG_2614.jpeg",
+    "status": null,
+    "age": "6 months old",
+    "sex": "Male",
+    "breed": "Collie x Staffie",
+    "notes": [
+      "can live with older children",
+      "friendly with strangers"
+    ],
+    "description": [
+      "Cadair arrived with us a few weeks ago with his siblings due to them being an accidental litter – we quickly discovered that they were unwell when they arrived and required a lot of care at the start – but they are all now well enough to find forever homes, five of his siblings are already settled in their new homes and are doing really well so we hope his turn comes along soon too. We will chat to successful candidates further about the illness they had and the care needed in his next home.",
+      "He is a bright, clever and very sweet boy who has masses of potential to be a great companion. Sadly due to his poor start he has missed out on a normal puppyhood so he is looking for a home with owners who have plenty of time to dedicate to his ongoing training and socialisation and the ability to get him out and about learning about the world, helping him adjust and grow in confidence over time. He has not lived in a house before and will require all of the relevant training including house training. Despite his poor start he is a confident lad who has taken everything in his stride so far!Cadair is very food motivated which will aid in his training.",
+      "He is a mix of active breeds so will require owners who will provide him with mental stimulation alongside physical exercise to keep him satisfied. Whilst he is young, and as he grows into an adolescent he will need to not be left alone for long periods and have the time he is left alone for built up gradually. Cadair will also need a secure garden for play time and to aid in his house training.",
+      "Cadair is looking for a home with older sensible teenagers and as the only pet in the home.",
+      "Please send in an application form for Cadair if you feel you can offer the home that he needs in order to thrive 🙂"
+    ]
+  },
+  {
+    "name": "Enzo",
+    "url": "https://ncar.org.uk/animals/enzo/",
+    "image": "https://ncar.org.uk/wp-content/uploads/2026/06/79ae9aee-4a3e-4f3c-acaf-98f570940a52.jpeg",
+    "status": null,
+    "age": "2 Years",
+    "sex": "Male",
+    "breed": "German Shepherd",
+    "notes": [
+      "can live with older children",
+      "friendly with strangers",
+      "is toilet trained",
+      "can't live with dogs",
+      "can't live with young children"
+    ],
+    "description": [
+      "Enzo is a big friendly boy who has sadly found himself here due to not getting on with the child in the home, so is now looking for a home with teenagers aged 14+.He is looking for an active home ideally with people who have experience around Shepherd breeds.",
+      "Enzo would greatly benefit from someone to spend time working mainly on his lead control, as he can be very strong at times. He has recently been introduced to wearing a Gencon and is responding really well up to now. With time and patience put into his lead work, his walks will be so much more enjoyable.He loves getting his nose into everything and takes great interest in all things in the hedgerows along the way on his walks.He would love a nice big garden to play in to stretch his legs and maybe take you on at a game of football!",
+      "Enzo can be quite vocal when he is around other dogs, he gets frustrated at times and lacks in manners, so can voice himself quite loudly at times. This is a must to be worked on for Enzo to become a well rounded dog in all areas. This will ensure he is under full control at all times when being outside of the home and gradually build on his positive dog social skills. Because of this, we are looking to rehome him as the only dog.",
+      "He loves being off lead in our paddocks and especially enjoys a game of fetch. Whether he brings it back to you though is up to him! He is fun to be around and likes a good game of chase when he’s having the zoomies.",
+      "In his previous home, Enzo was showing signs of guarding his owners when the child was around, so we feel a home with older teenagers would suit him best, so he can relax more when in his surroundings.",
+      "If you are a fan of the outdoors and exploring our beautiful countryside, then Enzo could be your new adventure buddy."
+    ]
+  },
+  {
+    "name": "Lola",
+    "url": "https://ncar.org.uk/animals/lola-3/",
+    "image": "https://ncar.org.uk/wp-content/uploads/2026/11/d59be918-585d-4177-8b5a-922539eb77c4.jpeg",
+    "status": null,
+    "age": "2 Years",
+    "sex": "Female",
+    "breed": "Husky X",
+    "notes": [
+      "can live with older children",
+      "can live with sensible children",
+      "friendly with dogs",
+      "friendly with strangers"
+    ],
+    "description": [
+      "Lola is a beautiful friendly girl who recently arrived at NCAR as a stray and sadly was never claimed, she is now looking for a new home with people that will spoil her rotten and appreciate all of the love she has to give.",
+      "Lola really loves people, she wants to greet everyone she sees and give out big hugs! Of course this isn’t always appropriate and is not something to be encouraged but who can say no to a fluffy Lola cuddle? Lola is quite vocal so that will be the Husky in her! She sings and chatters constantly which we find adorable but some neighbours may disagree. Lola is looking for a home where she won’t be left alone for too long, she much prefers spending time with her favourite humans than being left to occupy herself.",
+      "Lola does not seem to know any commands and is not currently housetrained although we imagine she will be a quick learner given how eager she is to please. She will benefit from all round general training and her lead work needs does require touching up. Currently she is a bit all over the place on lead and wants to explore everything!",
+      "Since her arrival, we have introduced her to a few dogs and up to now she is more focused on the person than the dog which is a good start. We will continue assessing her as she stays with us.",
+      "We hope this lovely lady is not with us too long, she is such a sweet girl and deserves to be on a sofa singing to her people!"
+    ]
+  },
+  {
+    "name": "Rolo",
+    "url": "https://ncar.org.uk/animals/rolo/",
+    "image": "https://ncar.org.uk/wp-content/uploads/2026/11/IMG_8128.jpeg",
+    "status": null,
+    "age": "1 Year",
+    "sex": "Male",
+    "breed": "Bernese Cross",
+    "notes": [
+      "friendly with strangers",
+      "is toilet trained",
+      "can't live with children"
+    ],
+    "description": [
+      "Rolo is a super handsome boy who was signed over to the rescue due to his owners circumstances changing. Rolo has a big character and is full of fun and absolutely loves playing fetch in the paddock along with going out for exciting long walks.",
+      "He is fully housetrained and knows basic commands which he loves to show off especially if it means he gets a ball or treat for doing so!",
+      "He would love an active home where he will gets lots of exercise with people who will further his education in terms of training and socialization.",
+      "Rolo is looking for an adult only home as he is very big, very bouncy and very boisterous! When frustrated or excited Rolo can jump up and has been known to nip or grab clothing, but this is something we are working on with him at the moment.",
+      "New owners will need to be confident with larger breed dogs and to be consistent with their training methods when it comes to Rolo, he is a big baby at heart and a lovely boy who just needs some finetuning and cleaning up around the edges.",
+      "We are still assessing Rolo around other dogs but for now we are looking for a home as the only dog in the household."
+    ]
+  },
+  {
+    "name": "Buzz",
+    "url": "https://ncar.org.uk/animals/buzz/",
+    "image": "https://ncar.org.uk/wp-content/uploads/2026/11/IMG-20261106-WA0013-e1794310427885.jpg",
+    "status": null,
+    "age": "3 Years Approx",
+    "sex": "Male",
+    "breed": "Dachsund Cross",
+    "notes": [
+      "can live with older children",
+      "can live with sensible children",
+      "friendly with dogs",
+      "friendly with strangers"
+    ],
+    "description": [
+      "Buzz arrived with us recently due to being taken into a vets as a stray and sadly his owners have not come forwards for him.",
+      "He is a short legged bundle of energy and excitement, and don’t be fooled by his little legs, as they can go quicker than you think!He loves his walks and can be strong on lead, so will require some basic lead training to get him to slow down and enjoy his walks rather than pulling everywhere.When he does calm down, he will sit, give paw and beg with his front legs going 100mph until he gets what he is after.",
+      "Buzz loves toys and will chase balls, rope toys and anything that looks exciting, but most definitely won’t bring it back and entices you into his game of chase me.",
+      "He is a funny little guy and enjoys cuddles and plenty of fuss, but his favourite thing is walking. He is looking for a fairly active home with people who can keep up with him and give him plenty of physical and mental stimulation so he doesn’t get bored.We do think Buzz will struggle to be left for longer periods of time as he is quite vocal since being with us, so would love someone with him a lot of the time.",
+      "Since arriving with us, he has been introduced to different dogs when on his walks and is happy to say hello. He could potentially be homed with a compatible dog of similar energy requirements pending mixes go well on site.",
+      "If you are an outdoorsy person with plenty of time on your hands, then maybe Buzz could be the one for you."
+    ]
+  },
+  {
+    "name": "Barney – Applications closed",
     "url": "https://ncar.org.uk/animals/barney/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/11/IMG_2431.jpeg",
     "status": null,
@@ -42,7 +193,7 @@
     "name": "Fleur",
     "url": "https://ncar.org.uk/animals/fleur/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/11/20261106_155034.jpg",
-    "status": null,
+    "status": "Reserved",
     "age": "3 Years",
     "sex": "Female",
     "breed": "Patterdale",
@@ -88,7 +239,7 @@
   {
     "name": "Basil",
     "url": "https://ncar.org.uk/animals/basil/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2026/11/IMG_2216.jpeg",
+    "image": "https://ncar.org.uk/wp-content/uploads/2026/11/19b0da1c-ba36-4893-ab23-f1fa7e7372ce.jpeg",
     "status": null,
     "age": "9 months",
     "sex": "Male",
@@ -108,10 +259,10 @@
     ]
   },
   {
-    "name": "Bruno 2 – Appointment booked",
+    "name": "Bruno 2",
     "url": "https://ncar.org.uk/animals/bruno-2/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/11/Adobe-Express-file.jpg",
-    "status": null,
+    "status": "Reserved",
     "age": "2 years 6 months",
     "sex": "Male",
     "breed": "Terrier X whippet",
@@ -131,10 +282,10 @@
     ]
   },
   {
-    "name": "Fred – Appointment booked",
+    "name": "Fred",
     "url": "https://ncar.org.uk/animals/fred/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/11/IMG_2609.jpeg",
-    "status": null,
+    "status": "Reserved",
     "age": "3 years approximately",
     "sex": "Male",
     "breed": "Sharpei X Malinois",
@@ -171,32 +322,6 @@
     ]
   },
   {
-    "name": "Tiffy – Appointment booked",
-    "url": "https://ncar.org.uk/animals/tiffy/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2026/11/Screenshot_20261102_135052_Gallery.jpg",
-    "status": null,
-    "age": "3years, 9 months.",
-    "sex": "Female",
-    "breed": "Chihuahua x Daschund",
-    "notes": [
-      "can live with sensible children",
-      "friendly with strangers",
-      "good on the lead",
-      "is toilet trained",
-      "can't live with dogs",
-      "can't live with young children"
-    ],
-    "description": [
-      "Tiffy is a loving but sensitive little dog who was signed over due to a change in her owners circumstances and through no fault of her own.",
-      "Tiffy is looking for a quiet home without other dogs where she can be the centre of attention. She loves being curled up on the lap of her favourite human and is not accustomed to being left alone, she does show signs of separation anxiety and would massively favour a home where she isn’t left alone for too long.",
-      "Tiffy could be rehomed with older sensible children 11+ but any potential adopters would need to be aware that Tiffy will need to meet everyone in the household multiple times before she could be rehomed to ensure she is familiar and confident with everyone.",
-      "Although Tiffy is the sweetest and happiest girl with people she knows she has been known to be snappy when scared, for this reason she is currently in a foster home as she has been finding kennel life particularly overwhelming.",
-      "Tiffy is housetrained, settles beautifully at night and travels well in the car with measures in place to help her to feel secure.",
-      "Tiffy walks nicely on lead however she is not used to being taken out and has an unreliable recall, she will require a secure garden to explore initially and introduced to the outside world slowly. Tiffy will need to remain on lead in any unsecure areas as she is a flight risk due to her nervous nature and lack of recall.",
-      "We do expect Tiffy to be popular and receive a large amount of interest, we will be responding only to enquiries that are most suitable as Tiffy is looking for quite a specific home. Please only apply if you feel you fit all the criteria and include as much information as you can on your enquiry form.Tiffy is a fantastic girl and we hope she finds her forever home very soon."
-    ]
-  },
-  {
     "name": "Harri",
     "url": "https://ncar.org.uk/animals/harri/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/10/IMG-20261020-WA0018-scaled.jpg",
@@ -205,24 +330,23 @@
     "sex": "Male",
     "breed": "French bulldog",
     "notes": [
-      "can live with older children",
-      "friendly with dogs",
-      "friendly with strangers",
-      "good on the lead"
+      "good on the lead",
+      "can't live with dogs",
+      "can't live with young children"
     ],
     "description": [
-      "Harri is a very friendly boy that came to us as a stray, we sadly have no history on him but he is now looking for his forever home where he can have lots of walks and attention!",
-      "Harri has been very friendly since he arrived, he’s likes meeting new people and is generally a chill lad. He enjoys his walks and will happy walk with you, exploring and sniffing everything! He walks well on lead, but due to his breed, care will have to be taken when walking him during hotter weather. He is still under assessment but he can live with children 14+, but this will depends as we contiune getting to know him.",
-      "Harri will happily ignore most dogs on walks, but will interact and can be quite intense and playful but he may be a bit too boisterous so we are looking for a home as the only dog. He is a very affectionate lad and just wants fuss, so we think being the only dog will be perfect for him! We can look at potentially doing mixes with a compatitable dog as we contiune to assess him.",
-      "Generally he is a playful boy, who has become a favourite quickly with volunteers. He settles well in his kennel and generally he is a sweet lad. We do not know what he is like with cats.",
-      "We are unsure of his age as this information wasn’t on his microchip. Please have a research about frenchie breed and health issues before applying. He does have a large skin fold over his nose, which will need regular cleaning and he can be a bit nervous of this area, so patience and some training is needed for this."
+      "Harri is a cute little dog that came to us as a stray, we sadly have no history on him but he is now looking for his forever home where he can have lots of walks and attention!",
+      "Harri enjoys his walks and will happily plod along with you once he knows you, he really seems to enjoy exploring and sniffing everything! He walks well on lead, but due to his breed, care will have to be taken when walking him during hotter weather. He is still under assessment and has been a little bit grumpy when overhandled and occasionally when meeting strangers. Harri would not enjoy living with children but older teens 16+ could live in the home providing they understand that Harri does need his own space at times.",
+      "Harri will happily ignore most dogs on walks, but will interact if allowed and can be quite intense and playful, he may be a bit too boisterous and tense so we are looking for a home as the only dog.",
+      "We are unsure of his age as this information wasn’t on his microchip. Please have a research about frenchie breed and health issues before applying. He does have a large skin fold over his nose, which will need regular cleaning and he can be a bit nervous of this area, so patience and some training is needed for this.",
+      "Harri is a nice boy and will need time to settle once in a quiet home and with understanding owners that give him the space he needs. We are sure that Harri will be a sweet and affectionate boy once he has built a bond with his owners."
     ]
   },
   {
     "name": "George",
     "url": "https://ncar.org.uk/animals/george/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/10/IMG-20261020-WA0016-scaled.jpg",
-    "status": "Reserved",
+    "status": null,
     "age": "3Years Approx",
     "sex": "Male",
     "breed": "Shar-pei Cross",
@@ -263,94 +387,6 @@
     ]
   },
   {
-    "name": "Cedric",
-    "url": "https://ncar.org.uk/animals/cedric/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2026/10/IMG-20261026-WA0002.jpg",
-    "status": "Reserved",
-    "age": "3 Years",
-    "sex": "Male",
-    "breed": "Saluki Cross",
-    "notes": [
-      "can live with older children",
-      "friendly with strangers",
-      "good on the lead",
-      "can’t live with cats"
-    ],
-    "description": [
-      "Cedric recently arrived with us due to being found wandering alone and nobody has come forward to claim him.",
-      "He has been friendly with people he has met so far and has obviously had a positive upbringing in his previous home from different behaviours noted.",
-      "Cedric loves to play off lead in the paddocks and enjoys just spending time with you. He will try to sit on your knee and thinks he’s more of a lap dog than Lurcher! He likes long walks and checking out every inch of the hedgerows along the roads with his long lurcher nose.",
-      "Introductions with other dogs have been positive so far for Cedric and we will continue to assess this as he stays with us. At present we feel a home as the only dog would benefit him best, so he can have all the attention to himself and time spent on positive interactions with other dogs on walks.",
-      "Cedric does have a the typical lurcher pray drive and cats need to keep at a distance when he is about! He is fairly easy to handle on lead and can be guided away with something more interesting like more people that are wanting to fuss him.",
-      "We think he has the potential to be homed with older children aged 12+ who are used to bouncy excitable dogs.",
-      "We hope Cedric’s new home is eager to come to meet him and not forgetting all of his cuddles they will receive in return."
-    ]
-  },
-  {
-    "name": "Skye",
-    "url": "https://ncar.org.uk/animals/skye/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2026/10/IMG_1787.jpeg",
-    "status": "Reserved",
-    "age": "3 Years 5 Months",
-    "sex": "Female",
-    "breed": "Labrador",
-    "notes": [
-      "can live with sensible children",
-      "can live with other dogs",
-      "friendly with dogs",
-      "has lived with dogs",
-      "can’t live with cats"
-    ],
-    "description": [
-      "Skye recently arrived with us due to her owners circumstances changing.She is a very sweet and super active girl, who wants to get her nose into everything that she can in hope that it could be food related!Skye has previously lived with another dog and they got on brilliant together, so she could potentially be homed with another compatible dog pending mixes went well on site.",
-      "She does require a certain amount of lead training and can be very strong on lead at times, but is extremely food motivated which will help gain better control.",
-      "Skye is an active younger girl who never keeps still as she always wants to be out and about, so would love a person to take her on long sociable walks to wear her springy legs out.",
-      "She is extremely quick at eating and will snatch food from you if she can. We are working on slowing things down as everything currently is all about how fast she can pinch it and make it disappear!Skye is looking for a home with dog savvy children aged 7+ who are used to excitable bouncy dogs.",
-      "She would make an amazing canine companion for the right person that will put the time into her."
-    ]
-  },
-  {
-    "name": "Sirius",
-    "url": "https://ncar.org.uk/animals/sirius/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2026/10/d1819667-2234-497e-913a-23ba81819501.jpeg",
-    "status": null,
-    "age": "1-2 Years",
-    "sex": "Male",
-    "breed": "Lurcher X",
-    "notes": [
-      "friendly with dogs",
-      "friendly with strangers",
-      "good on the lead"
-    ],
-    "description": [
-      "Sirius is a handsome, friendly boy that arrived to the rescue as a stray. Sadly, no one has claimed him so he is now looking for a new family to have lots of adventures with!",
-      "Sirius can be a little nervous initally meeting people, but then is your best friend and loves fuss and cuddles! He is a playful pup that likes a play off lead, and loves to do zoomies! He can be quite jumpy and excited, so will need owners that will put in the time with training for him. He is a young lad that finds everything excited but will need general training and socialisation. Sirius can be barky with dogs, but this is frustration as he is very playful and silly once he meets them. He would benefit from calm interactions around dogs to build up his confidence. At the moment he is looking for a home as the only dog.",
-      "Sirius can be nervous with new things, including the vets, but generally settles pretty well. He can pull on lead so will again need some lead training. Following further assessment we feel that Sirius would be best suited to an adult only home.",
-      "Sirius can be quite protective of his food and will growl if you hover too close to him – so he will need space while he is eating and settling in the home. We can advise anyone interested in him with more information on how to manage and avoid this behaviour.",
-      "Generally he is an amazing boy who clearly hasn’t had much structure and will need a stable home with consistence training and lots of fun adventures. He’ll be an amazing boy once he has settled with so much potential!"
-    ]
-  },
-  {
-    "name": "Toby",
-    "url": "https://ncar.org.uk/animals/toby/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2026/10/961cc97d-63d4-4ffe-ad79-c577915d6e11-e1792336341528.jpeg",
-    "status": "Reserved",
-    "age": "1 Year 1 Month",
-    "sex": "Male",
-    "breed": "Staffy",
-    "notes": [
-      "can live with older children",
-      "friendly with strangers"
-    ],
-    "description": [
-      "Toby recently arrived with us due to being found as a stray, sadly no one has come forward to claim him.",
-      "He is a happy, energetic boy who enjoys nothing more than spending time with you and having plenty of cuddles, although he thinks he is a small lapdog when he sit on your knee.. Toby can be quite jumpy and full on at first, so we think a home with children aged 12+ would suit him best with his energy levels.",
-      "He loves playing off lead and zooms around none stop. He can get over excited at times and just needs gentle guidance to calm down. His next owner will need to be happy putting some general training into Toby as he is a young lad that needs consistency. We have introduced Toby to a few dogs since he arrived and he pulls towards them to say hello, then tenses up quite a lot due to being unsure. We will continue to assess him with dogs whilst he is with us, but for now is looking to be the only dog in the home.",
-      "Since arriving with us, Toby has shown to be quite a stressy boy in kennels and would love nothing more than an active owner to take him on plenty of exciting adventures over the hills, then snuggle up on the sofa together.",
-      "If you love the outdoors and would love a hiking buddy, then maybe Toby is the dog for you."
-    ]
-  },
-  {
     "name": "Dominik",
     "url": "https://ncar.org.uk/animals/dominik/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/10/IMG-20261014-WA0000-scaled.jpg",
@@ -375,7 +411,7 @@
     ]
   },
   {
-    "name": "Robin – Appointment booked",
+    "name": "Robin",
     "url": "https://ncar.org.uk/animals/robin/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/10/IMG-20261010-WA0005.jpg",
     "status": null,
@@ -399,23 +435,6 @@
     ]
   },
   {
-    "name": "Welsh Pups",
-    "url": "https://ncar.org.uk/animals/welsh-pups/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2026/10/81F22DD2-2C95-4010-A4F9-5A6B3C98C119.jpeg",
-    "status": null,
-    "age": "5 months old",
-    "sex": "Male",
-    "breed": "Collie x Staffie",
-    "notes": [],
-    "description": [
-      "We recently had 8 Collie x Staffie puppies brought to us due to them being an accidental litter. They are very cute, cheeky and have lots of potential to be amazing companions in the right home. They are now looking for their forever homes, where they can get lots of training and socialising to become well-rounded adults, as well have lots of adventures and love with their families. These are the puppies that came in with an illness, thankfully after lots of care they are much better now and we will chat to suitable candidates further about this.",
-      "We have 2 girls and 3 boys left (Idris has gone to his new home and Ogwen + Pen are now reserved). They vary in size currently and are likely to be medium sized when fully grown. They are lively pups who will need homes with owners that are dedicated to their ongoing training and socialisation to ensure that they mature into well-rounded adult dogs. They have had limited training so far but we will continue working with them during their stay with us. They are clever pups who are also very food orientated which will aid in their training.",
-      "Due to their breed, we are expecting that they will have plenty of energy and be eager to go on lots of walks and adventures. Please research the breeds to understand their behaviour and what to expect. Whilst they are puppies, and as they grow into adolescents they will need to not be left alone for long periods. They will also need a secure garden.",
-      "At present we are looking for adult only homes or older sensible teenagers who will follow instructions for the care of these puppies. We are looking for homes where they are the only pets in the home.",
-      "They have had a tough start in life and really need to find stable + secure forever homes – please only apply if you have put a lot of thought into the decision to apply as they are a 10+ year commitment and will need a lot of time and effort putting into them whilst they are so young. Please include plenty of information on your application to help us find them the most suitable homes."
-    ]
-  },
-  {
     "name": "Stella",
     "url": "https://ncar.org.uk/animals/stella/",
     "image": "https://ncar.org.uk/wp-content/uploads/2025/11/IMG_6212-e1790258498540.jpeg",
@@ -433,27 +452,6 @@
       "Generally she is a great girl, that likes her walks and playing with toys and balls. She is treat orientated, so this will help with any training and she is eager to learn so would be amazing to teach her tricks etc!",
       "Stella can be rehomed with older children that will respect her space but get involved with training and ball games! She can be an independent lady who likes to do her own things. She can be left up to 4hours with no issues and would be a good girl in the home, housetrained and travels well in the car.",
       "We hope she isn’t waiting too long for a new home as it is sad she has been returned to the rescue at such a young age."
-    ]
-  },
-  {
-    "name": "Rags",
-    "url": "https://ncar.org.uk/animals/rags/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2026/09/2616b121-4549-4428-b38d-b8cff85c8c46.jpeg",
-    "status": "Reserved",
-    "age": "5/6Years, Approx",
-    "sex": "Male",
-    "breed": "Collie",
-    "notes": [
-      "can live with older children",
-      "friendly with strangers",
-      "good on the lead"
-    ],
-    "description": [
-      "Rags is a super friendly boy that came to the rescue due to no fault of his own! He is now looking for his forever home where he can get lots of walks and games of chase with a ball!",
-      "Rags is a friendly boy that has became with friends with everyone he has met so far! He loves a game of chase and loves playing ball with you. He’s an energetic boy who likes his walks so he will need a home that can provide him with plenty of exercise and adventures. He generally walks pretty well on lead but can occassionaly pull so owners will be need to be strong enough or provide some lead training.",
-      "Rags is currently looking for a home as the only dog, this may be reassessed as we get to know him more but we think he’ll love being the centre of attention in his next home! He is fine passing dogs on walks, and in general he is quite excited to be out and about meeting new people and dogs. He can rehomed with children 12+ who can get involved with his training. He does really really like toys and can be snatchy with them (only when playing, no aggression) so any children will need be confident around bigger dogs.",
-      "Rags does really like your company so he’ll be better suited to a home that won’t leave him alone too much and can get him out playing.",
-      "Rags will really appeal to collie lovers as he is a great, affectionate boy who the kennel staff have loved getting to know! We hope he finds his forever home soon so he can have lots of home comforts and cuddles."
     ]
   },
   {
@@ -676,27 +674,6 @@
     ]
   },
   {
-    "name": "Maverick – Working with potential adopter",
-    "url": "https://ncar.org.uk/animals/maverick/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2026/07/20390818-d9e7-40ec-a708-1c0248179c2f.jpeg",
-    "status": null,
-    "age": "2 years old",
-    "sex": "Male",
-    "breed": "German Shepherd cross Lurcher",
-    "notes": [
-      "friendly with strangers",
-      "is toilet trained",
-      "can't live with young children"
-    ],
-    "description": [
-      "Maverick is a very sweet, bouncy lad that came to us a stray. He was initially very nervous and wary with us but has grown into this friendly and energetic lad that is now looking for his forever home.",
-      "Maverick is only young, and it is clear he has not experienced very much of the world. He was quite timid when he first arrived and took a couple days for him to come out of his shell. Now he is an affectionate lad who loves a fuss, but he can be a handful on lead. He will need a strong owner that can manage his strength and start lead training with him. He can be jumpy and boisterous off lead, especially if balls are involved so he is currently looking for an adult only home. We can assess this as we get to know him.",
-      "He will need plenty of training in his next home, he clearly hasn’t had much training before here. He will need a very active home where he can get lots of exercise, as well as mental stimulation. He is quite a stressy boy here so will need owners with similar breed experience to manage his energy levels and concentrate on his training.",
-      "We have started testing him around dogs now that he is more settled with us, at the moment with slow introductions he calms down around calmer dogs but can be unsure and vocal around bouncy or larger dogs so will need further socialisation training in the home. We will keep working with him on this during his stay with us and we can go through this in more detail with anyone interested in him.",
-      "Generally, Maverick is a great lad with so much potential and this is very much wasted in kennels."
-    ]
-  },
-  {
     "name": "Callie",
     "url": "https://ncar.org.uk/animals/callie/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/04/IMG_2612.jpeg",
@@ -720,7 +697,7 @@
   {
     "name": "Bunny",
     "url": "https://ncar.org.uk/animals/bunny/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2026/04/41e2607e-4dbb-4788-a8af-df4de782e648.jpeg",
+    "image": "https://ncar.org.uk/wp-content/uploads/2026/04/IMG_2198.jpeg",
     "status": null,
     "age": "7 years 5 months",
     "sex": "Female",
@@ -734,7 +711,7 @@
     ],
     "description": [
       "Bunny is a lovely girl who has come into our care as a stray and no one has come forward to claim her, so she is now up for adoption and looking for a new home.",
-      "Bunny only has three legs – this doesn’t hold her back or phase her at all! She is a very confident and jumpy girl who everyone is surprise of her missing leg and her age! She is a friendly girl who loves meeting new people and giving hugs + kisses, she can be boisterous at times so we feel she will be best suited to a home with sensible children aged 12+ in her next home – she is still under assessment so this may change in the future. She can jump to head-butting height so anyone interested in her will have to tolerate her bouncy nature, and encourage training to calm down.",
+      "Sweet Bunny only has three legs – this doesn’t hold her back or phase her at all! She is a very confident and bouncy girl and everyone is surprised about her missing leg and her age (7)! She is a friendly girl who loves meeting new people and giving hugs + kisses she can be boisterous at times so we feel she will be best suited to a home with sensible and confident children aged 14+. She can jump to head-butting height so anyone interested in her will have to tolerate her bouncy nature, and encourage training to calm down.",
       "We feel that she will thrive as the only pet in the home, she can be reactive on walks but we think she just likes to bark and does settle down after a while. She will need socialision to reduce the reactivity and work on her lead work around dogs. Due to us not having any history on Bunny she is looking for a cat free home.",
       "She loves her walks and being out and about so will require daily exercise in her next home. She can pull on lead at times so will need more work in this area, she will need owners that are strong and fit enough to put in the work of training and providing plenty of exercise. She will need mental stimulation too as she sometimes struggles on her other legs (due to the loss of her front leg).",
       "Bunny is a bit bonkers but she is a favourite and she will be a cheeky, funny girl in the home. We really hope she finds a new home soon so that she can get back to enjoying home comforts 🙂"
@@ -822,28 +799,6 @@
       "Despite not receiving any training or being walked on a lead until he came into us, Tyson is eager to learn and has already shown improvement during his time with us. Tyson is a friendly boy with people and will meet his best friends with a big jump and a kiss! He will be a great adventure companion as he is always eager to go for walks and explore new places! However, it’s clear Tyson hasn’t seen much of the outside world as he can be overwhelmed sometimes. However, with a confident handler, he will thrive in a home. Tyson is looking for a home with adults only.",
       "Tyson isn’t a fan of other dogs and will bark at some especially if they bark at him first, other times he is happy to ignore them and carry on sniffing – he loves quiet walks away from busy areas as he can relax fully then. He can be strong on lead at times so new owners must be able to handle his strength. Tyson is a big lover of toys so would love a garden of his own to play in but requires high fences.",
       "Overall, Tyson is a wonderful dog with a lot of potential, and we are confident that with a patient, loving, and experienced owner, he will thrive and make a great addition to any family."
-    ]
-  },
-  {
-    "name": "Iris",
-    "url": "https://ncar.org.uk/animals/iris/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2025/05/fe6f34fd-8750-44f1-ab80-531183e1b815.jpeg",
-    "status": null,
-    "age": "5 years",
-    "sex": "Female",
-    "breed": "Anatolian shepherd cross",
-    "notes": [
-      "can live with older children",
-      "friendly with strangers",
-      "can’t live with cats",
-      "can't live with dogs"
-    ],
-    "description": [
-      "Iris is a sweet girl who came to us in 2023 via another rescue. She is originally from Cyprus, and came over to the UK in September of 2022, and has been in kennels since.",
-      "She is a big girl – her recent weight is 46kg. She is a very sweet girl who loves people and being with you, but is also quite happy to go off and do her own thing. Iris is a sensitive girl who can get spooked by sudden movements and they can cause her to flinch and cower away submissively. She will need a calm and gentle home where she can learn to trust and to be confident in new situations. It has been years since she has lived in a home environment – if she ever did in Cyprus, during her stay with us she did go to a home on a trial and was there for a month but this unfortunately didn’t work out. When she first went to this home she was too scared to come inside from the garden but gradually gained confidence with this. Typical of her breed she can be vocal at times and will suit a home in a quiet area. Iris’ ideal home would have a large secure garden for her to potter around in as she does enjoy chilling outside.",
-      "Iris is not dog friendly and despite us trying to work with her during her stay with us she can be very reactive to dogs here on site and also has been in her previous placements, and due to her size she is very strong on the lead when she does react so would need owners that are physically capable of handling her strength and are used to strong big dogs. We have trained her to walk on a gen-con headcollar which helps to manage her strength. Iris will walk past some dogs with no reaction but can take you by surprise as there is no known pattern of which dogs she will or won’t react to. Iris is a chilled and laidback girl who will not need walking every single day, she will require quiet areas for exercise and will benefit from going to secure off lead areas to have a good run every now and them.",
-      "She could potentially live with older teenagers who are calm and understand to take things at her pace. She is a lovely girl with the best run in the paddock when she gets zoomies and loves to chase a tennis ball!",
-      "Iris is a really lovely girl who will thrive in the right home."
     ]
   },
   {
