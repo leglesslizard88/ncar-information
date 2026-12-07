@@ -1,5 +1,36 @@
 [
   {
+    "name": "Maverick",
+    "url": "https://ncar.org.uk/animals/maverick/",
+    "image": "https://ncar.org.uk/wp-content/uploads/2026/12/IMG_1117.jpeg",
+    "status": null,
+    "age": "2",
+    "sex": "Male",
+    "breed": "Shepherd type",
+    "notes": [
+      "friendly with strangers",
+      "is toilet trained"
+    ],
+    "description": []
+  },
+  {
+    "name": "comet",
+    "url": "https://ncar.org.uk/animals/comet/",
+    "image": "https://ncar.org.uk/wp-content/uploads/2026/12/IMG-20261201-WA0005.jpg",
+    "status": null,
+    "age": "5 years",
+    "sex": "Male",
+    "breed": "Dalmatian",
+    "notes": [
+      "can live with older children",
+      "can live with sensible children",
+      "friendly with strangers",
+      "is toilet trained",
+      "can't live with dogs"
+    ],
+    "description": []
+  },
+  {
     "name": "Russel",
     "url": "https://ncar.org.uk/animals/russel/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/11/IMG_2992.jpeg",
@@ -13,18 +44,13 @@
       "has lived with dogs",
       "is toilet trained"
     ],
-    "description": [
-      "Russel is a 10 year old Collie cross who was signed over with his father after their owner sadly passed away. Russ may be classed as a senior in some people’s eyes but he certainly doesn’t class himself as one! He is full of life and energy, he enjoys his walks and chasing after tennis balls although bringing them back is something he needs to work on!",
-      "Russ knows basic commands such as ‘sit’ and ‘high five’ and is a huge foodie, he practically dives into his dinner bowl but tries to be a gentleman when taking treats (in the hopes you will have another one hidden away for him for being such a good boy!) Russel has not lived with children before but we feel could be rehomed to a home with older sensible children, he does love fusses and attention.",
-      "Russel can pull on lead slightly and we have found him to be reactive around other dogs at the rescue, he is looking for a home as the only dog at the minute. This may change pending further assessments.",
-      "Russel would love a sofa to snooze on and a garden to run around in, he has plenty of life left in him and we are sure he will make a great companion for his new family. There is never a dull day with lovely Russel around."
-    ]
+    "description": []
   },
   {
     "name": "Celt",
     "url": "https://ncar.org.uk/animals/celt/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/11/8bfed42c-22c6-4a39-a211-c0b5a4257cf2.jpeg",
-    "status": null,
+    "status": "Reserved",
     "age": "11 years 10 months",
     "sex": "Male",
     "breed": "Kelpie X Collie",
@@ -35,18 +61,13 @@
       "has lived with dogs",
       "is toilet trained"
     ],
-    "description": [
-      "Celt is a gentle and affectionate older boy who is looking for a lovely peaceful home to retire gracefully in. Celt was signed over to us recently after his owner sadly passed away, he is understandably bewildered and we would love to get him back to his home comforts.",
-      "Celt is housetrained, knows basic commands, travels well in the car and walks nicely on lead. He has however been tense around other dogs since his arrival at NCAR and we are still assessing whether he could potentially live with another calm dog as he has done previously but for now we are looking for a home where Celt is the only dog.",
-      "Celt has lived in a quiet home with one owner for the majority of his life and this suited him nicely, he could however live with older sensible children who appreciate that he is no spring chicken and will be gentle with him. Celt looks great for his age and still enjoys his walks but his favourite thing to do is to dig! He would love trips to the beach where he can dig to his hearts content and perhaps the flower beds in his new home should be protected unless you are looking for a helping hand in rearranging the garden!",
-      "Celt is a lovely low maintenance chap who is ready to bring joy to a new family in time for Christmas."
-    ]
+    "description": []
   },
   {
     "name": "coco",
     "url": "https://ncar.org.uk/animals/coco/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/11/IMG_2971.jpeg",
-    "status": null,
+    "status": "Reserved",
     "age": "5",
     "sex": "Male",
     "breed": "Bulldog",
@@ -58,12 +79,7 @@
       "has lived with dogs",
       "is toilet trained"
     ],
-    "description": [
-      "Coco is a comical boy who is full of personality, he is friendly with strangers and loves a good fuss. Coco was signed over to NCAR through no fault of his own and has lived with children and another dog previously. He could potentially be rehomed with another compatible neutered dog pending successful meets at the rescue although this may change as we continue to assess him further.",
-      "Coco is a chunky boy at 30kg and does need to lose a bit of weight, he is looking for a home with people familiar with flat faced breeds who understand their exercise limits and potential health issues. Coco has not received much exercise recently and his fitness needs building up gradually, we are told that exercise is not his favourite activity and he will stand by the door when let out in the garden or go on strike on walks when he is tired and refuse to budge. We are sure he will begin to enjoy his exercise once he drops a few kilos!",
-      "Coco is playful and loves attention, he is very much a main character! His favourite toy is unfortunately crocs and he has destroyed countless pairs in the home, does that make him a croc lover or hater? Hmm… Coco could be rehomed with older children who are used to boisterous dogs like himself, he can get rather humpy when excited and doesn’t always realise how big he is! Coco also likes to backchat and will hilariously let out a little bark when he is told no.",
-      "Coco is a great boy and we are sure he will appeal to lovers of the breed."
-    ]
+    "description": []
   },
   {
     "name": "Hugo 2",
@@ -79,18 +95,13 @@
       "is toilet trained",
       "can't live with young children"
     ],
-    "description": [
-      "Hugo is an active and sociable boy who was signed over due to an older male dog in the home not being happy having to share his home with him. Hugo did also live with a young female dog without issue for the last two months and there is potential for him to be rehomed with another compatible dog pending successful meets at the rescue. We do feel that he could also thrive as the only dog in the home and we are still assessing which option will be most ideal for Hugo.",
-      "Hugo is looking for an active home with people who are familiar with his breed, he loves going out for long walks with his nose stuck to the floor soaking up all of those exciting and interesting smells. Hugo can be strong on lead initially but settles well, we are told that his recall is none existent and he turns off his ears as soon as the lead is  unclipped! Hugo also enjoys a good bark and likes to be vocal particularly when he is excited.",
-      "Hugo has been friendly with strangers and enjoys a good fuss with volunteers at the rescue. He enjoys playing fetch in our secure paddock and learning tricks in exchange for a tasty treat. We are looking for a home without young children for Hugo however homes with older children 14+ will be considered.",
-      "Hugo is not finding kennel life very fun and heartbreakingly he does drop to the floor on his way back to the kennel in the hopes that he doesn’t have to go in. We hope the day comes very soon when we can take him towards a car for the start of his new life and not back to the kennel to wait another day."
-    ]
+    "description": []
   },
   {
-    "name": "Hugo 1 – Appointment Booked",
+    "name": "Hugo 1",
     "url": "https://ncar.org.uk/animals/hugo-1/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/11/ef2e635e-fd15-468d-9c49-5b8377ae537b.jpeg",
-    "status": null,
+    "status": "Reserved",
     "age": "2 years old",
     "sex": "Male",
     "breed": "Staffie",
@@ -99,12 +110,7 @@
       "can live with sensible children",
       "friendly with strangers"
     ],
-    "description": [
-      "Hugo is a super sweet boy who recently arrived with us due to not getting the care that he needs. Sadly on arrival he was extremely underweight and requires regular weighed feeds to gradually build him back up to good health. Now he is on regular meals and good food we are already seeing improvements with him and know he will recover much faster in a comfy home environment. We will advise and support his next owners with his recovery.",
-      "He loves plenty of fuss and attention and would love someone to be home a lot to spend time with him as he doesn’t like being left alone for long periods. Hugo has lived in a family environment previously and is a really lovely boy. He is looking for a home with older children who can get involved in his daily routine. He is friendly with other dogs out and about but hasn’t lived with them since he was younger.",
-      "We have been told that he was crated a lot in his previous home and his routine has been all over the place due to his owner not having time for him – he will thrive in a home with a steady routine and boundaries to help him settle. He hasn’t been taken on walks recently, since being with us he is loving being out and about exploring but will need his exercise levels built up gradually whilst he builds up his weight and muscles. We have been advised that Hugo travels well in the car.",
-      "We are sure that Hugo will appeal to Staffie lovers and we really hope he finds a new home soon so that he can enjoy home comforts!"
-    ]
+    "description": []
   },
   {
     "name": "Wyddfa",
@@ -118,13 +124,7 @@
       "can live with older children",
       "friendly with strangers"
     ],
-    "description": [
-      "Wyddfa is a very handsome boy who arrived with us a few weeks ago with his siblings due to them being an accidental litter – we quickly discovered that they were unwell when they arrived and required a lot of care at the start – but they are all now well enough to find forever homes, five of his siblings are already settled in their new homes and are doing really well so we hope his turn comes along soon too. We will chat to successful candidates further about the illness they had and the care needed in his next home.",
-      "He is a bright, clever and very sweet boy who has masses of potential to be a great companion. Sadly due to his poor start he has missed out on a normal puppyhood so he is looking for a home with owners who have plenty of time to dedicate to his ongoing training and socialisation and the ability to get him out and about learning about the world, helping him adjust and grow in confidence over time. He has not lived in a house before and will require all of the relevant training including house training. Despite his poor start he is a confident lad who has taken everything in his stride so far!Wyddfa is very food motivated which will aid in his training. He is a very sweet boy who checks in with you often and wants to please.",
-      "He is a mix of active breeds so will require owners who will provide him with mental stimulation alongside physical exercise to keep him satisfied. Whilst he is young, and as he grows into an adolescent he will need to not be left alone for long periods and have the time he is left alone for built up gradually. Wyddfa will also need a secure garden for play time and to aid in his house training.",
-      "Wyddfa is looking for a home with older sensible teenagers and as the only pet in the home.",
-      "Please send in an application form for Wyddfa if you feel you can offer the home that he needs in order to thrive 🙂"
-    ]
+    "description": []
   },
   {
     "name": "Tryfan",
@@ -138,13 +138,7 @@
       "can live with older children",
       "friendly with strangers"
     ],
-    "description": [
-      "Tryfan arrived with us a few weeks ago with his siblings due to them being an accidental litter – we quickly discovered that they were unwell when they arrived and required a lot of care at the start – but they are all now well enough to find forever homes, five of his siblings are already settled in their new homes and are doing really well so we hope his turn comes along soon too. We will chat to successful candidates further about the illness they had and the care needed in his next home.",
-      "He is a bright, clever and very sweet boy who has masses of potential to be a great companion. Sadly due to his poor start he has missed out on a normal puppyhood so he is looking for a home with owners who have plenty of time to dedicate to his ongoing training and socialisation and the ability to get him out and about learning about the world, helping him adjust and grow in confidence over time. He has not lived in a house before and will require all of the relevant training including house training. Despite his poor start he is a confident lad who has taken everything in his stride so far!Tryfan is very food motivated which will aid in his training and also loves toys, especially teddies!",
-      "He is a mix of active breeds so will require owners who will provide him with mental stimulation alongside physical exercise to keep him satisfied. Whilst he is young, and as he grows into an adolescent he will need to not be left alone for long periods and have the time he is left alone for built up gradually. Tryfan will also need a secure garden for play time and to aid in his house training.",
-      "Tryfan is looking for a home with older sensible teenagers and as the only pet in the home. We will continue to work with Tryfan on his socialisation and manners whilst he is with us, but he really will thrive once out of kennels and in a calm stable home environment.",
-      "Please send in an application form for Tryfan if you feel you can offer the home that he needs in order to thrive 🙂"
-    ]
+    "description": []
   },
   {
     "name": "Enzo",
@@ -161,20 +155,13 @@
       "can't live with dogs",
       "can't live with young children"
     ],
-    "description": [
-      "Enzo is a big friendly boy who has sadly found himself here due to not getting on with the child in the home, so is now looking for a home with teenagers aged 14+.He is looking for an active home ideally with people who have experience around Shepherd breeds.",
-      "Enzo would greatly benefit from someone to spend time working mainly on his lead control, as he can be very strong at times. He has recently been introduced to wearing a Gencon and is responding really well up to now. With time and patience put into his lead work, his walks will be so much more enjoyable.He loves getting his nose into everything and takes great interest in all things in the hedgerows along the way on his walks.He would love a nice big garden to play in to stretch his legs and maybe take you on at a game of football!",
-      "Enzo can be quite vocal when he is around other dogs, he gets frustrated at times and lacks in manners, so can voice himself quite loudly at times. This is a must to be worked on for Enzo to become a well rounded dog in all areas. This will ensure he is under full control at all times when being outside of the home and gradually build on his positive dog social skills. Because of this, we are looking to rehome him as the only dog.",
-      "He loves being off lead in our paddocks and especially enjoys a game of fetch. Whether he brings it back to you though is up to him! He is fun to be around and likes a good game of chase when he’s having the zoomies.",
-      "In his previous home, Enzo was showing signs of guarding his owners when the child was around, so we feel a home with older teenagers would suit him best, so he can relax more when in his surroundings.",
-      "If you are a fan of the outdoors and exploring our beautiful countryside, then Enzo could be your new adventure buddy."
-    ]
+    "description": []
   },
   {
-    "name": "Lola 2 – Appointment Booked",
+    "name": "Lola 2",
     "url": "https://ncar.org.uk/animals/lola-3/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/11/d59be918-585d-4177-8b5a-922539eb77c4.jpeg",
-    "status": null,
+    "status": "Reserved",
     "age": "2 Years",
     "sex": "Female",
     "breed": "Husky X",
@@ -184,13 +171,7 @@
       "friendly with dogs",
       "friendly with strangers"
     ],
-    "description": [
-      "Lola is a beautiful friendly girl who recently arrived at NCAR as a stray and sadly was never claimed, she is now looking for a new home with people that will spoil her rotten and appreciate all of the love she has to give.",
-      "Lola really loves people, she wants to greet everyone she sees and give out big hugs! Of course this isn’t always appropriate and is not something to be encouraged but who can say no to a fluffy Lola cuddle? Lola is quite vocal so that will be the Husky in her! She sings and chatters constantly which we find adorable but some neighbours may disagree. Lola is looking for a home where she won’t be left alone for too long, she much prefers spending time with her favourite humans than being left to occupy herself.",
-      "Lola does not seem to know any commands and is not currently housetrained although we imagine she will be a quick learner given how eager she is to please. She will benefit from all round general training and her lead work needs does require touching up. Currently she is a bit all over the place on lead and wants to explore everything!",
-      "Since her arrival, we have introduced her to a few dogs and up to now she is more focused on the person than the dog which is a good start. We will continue assessing her as she stays with us.",
-      "We hope this lovely lady is not with us too long, she is such a sweet girl and deserves to be on a sofa singing to her people!"
-    ]
+    "description": []
   },
   {
     "name": "Rolo",
@@ -205,14 +186,7 @@
       "is toilet trained",
       "can't live with children"
     ],
-    "description": [
-      "Rolo is a super handsome boy who was signed over to the rescue due to his owners circumstances changing. Rolo has a big character and is full of fun and absolutely loves playing fetch in the paddock along with going out for exciting long walks.",
-      "He is fully housetrained and knows basic commands which he loves to show off especially if it means he gets a ball or treat for doing so!",
-      "He would love an active home where he will gets lots of exercise with people who will further his education in terms of training and socialization.",
-      "Rolo is looking for an adult only home as he is very big, very bouncy and very boisterous! When frustrated or excited Rolo can jump up and has been known to nip or grab clothing, but this is something we are working on with him at the moment.",
-      "New owners will need to be confident with larger breed dogs and to be consistent with their training methods when it comes to Rolo, he is a big baby at heart and a lovely boy who just needs some finetuning and cleaning up around the edges.",
-      "We are still assessing Rolo around other dogs but for now we are looking for a home as the only dog in the household."
-    ]
+    "description": []
   },
   {
     "name": "Angus",
@@ -228,13 +202,7 @@
       "can't live with dogs",
       "can't live with young children"
     ],
-    "description": [
-      "Angus is a handsome lad who originally came into our care as a stray and no one came forward to claim him, we did manage to find him a new home but he has sadly come back due to being too much for his owner. He is now looking for a new home and we hope he finds a suitable active home soon as he is a friendly lad who is sadly struggling with kennel life.",
-      "Angus is friendly and likes to meet people and is always very interested in his surroundings, he will make a great adventure buddy for someone as he is quite confident and loves being out and about walking.",
-      "He can be quite strong on the lead here and will require ongoing training to help with this but we also feel he will calm down quite a lot once he is out of kennels and is getting a lot of exercise. Angus likes running and sniffing in our secure paddocks, at the moment he doesn’t have any recall so he will require training in a few areas and will thrive in a home with owners who have the time to dedicate to him. He is looking for a home with sensible teenagers 14+. He is looking for a home with 6ft fences in the garden and he will need to be supervised when let out there as he did turn out to be a bit of an escape artist when he first went to his previous home. He is looking for a home where he won’t be left alone much as he thrives on human company.",
-      "In his previous home he would get quite barky when he saw other dogs, this isn’t a behaviour he displays here at the rescue much and we do think with the right owners this will improve. He is looking to be the only pet in the home but with continued socialisation out and about.",
-      "We hope a suitable home comes along soon for this handsome boy!"
-    ]
+    "description": []
   },
   {
     "name": "Falcon",
@@ -249,16 +217,7 @@
       "can't live with dogs",
       "can't live with children"
     ],
-    "description": [
-      "Falcon is a nervous but playful boy who was found as a stray, unfortunately his previous owner did not come forward to claim him so he is now looking for his new forever home.",
-      "Falcon is an energetic and intelligent boy, his favourite thing to do is play fetch or have a good game of tug of war. He would play all day if he could!",
-      "He can be unsure around strangers and having unfamiliar people in his space, so any potential adopters would need to visit the rescue multiple times in order to build up a bond with him.",
-      "Falcon is getting more playful and showing us his cheeky side in the paddock, it can just take him a bit of time to warm up to you to begin with.",
-      "He has shown to be quite fearful around the vets and we are currently working on muzzle training him which he is doing well with, so new owners need to be prepared to put time into de-sensitizing him in this area gradually.",
-      "Falcon will need plenty of exercise in his new home, so is looking for an active owner to fulfill his exercise needs. He can be strong on lead but does settle down nicely when away from the rescue. We have noted that Falcon can panic when he sees other dogs and can react if allowed to, so is looking for a home in a quiet area and will need exercising in areas not frequented by lots of dogs whilst owners work on his reactivity. Our behaviourist is available to offer assistance in these areas.",
-      "Falcon has been fairly clean in his kennel since arriving with us and we expect only a small refresher should be needed for him to be fully housetrained in the home. He has also settled nicely and we have not seen any destructive behaviours from him when inside of his kennel. Falcon would love a large secure garden to play in without neighbouring dogs and a quiet adult only home without many visitors.",
-      "We know we are looking for quite a specific home for this quirky boy but we would really love to see him relax and learn to trust people and he needs an appropriate home to do so. With lots of training and confidence building we hope Falcon will thrive."
-    ]
+    "description": []
   },
   {
     "name": "Basil",
@@ -274,13 +233,7 @@
       "friendly with strangers",
       "can't live with young children"
     ],
-    "description": [
-      "Basil is a wonderful young dog who was signed over to the rescue earlier in the year with his two sisters. His sisters both quickly found new homes but sadly lovely Basil is still patiently waiting for his turn.",
-      "Basil is incredibly intelligent, loyal and loving, he picks up commands quickly and will thrive in a home with confident and experienced owners who are committed to his training and pushing him to fulfill his potential. Basil is a sensitive boy who loves to please people, he tries so very hard to be a good boy but sometimes his excitement can get the better of him and he certainly does have his share of crazy moments! We are currently working hard on keeping all four feet on the floor and improving his on lead skills. Because of Basil’s bouncy and boisterous nature (with the odd nip and teeth chatter thrown in for good measure) we would be looking for a home without young children for him, he could be rehomed with older teenagers 16+ who could help with his training and socialisation.",
-      "Basil is super friendly when meeting strangers and will sit by their feet nicely for fusses, he is also a very good boy at the vets. He walks well on lead once he has settled and passes vehicles, people and other dogs without issue with correct handling. Basil does enjoy being around other dogs and is still learning appropriate behaviours, we feel he would best suit a home with an older tolerant female dog.",
-      "It is important to note that baby Basil has only ever been inside a home a handful of times and new owners will need to start from scratch with him. He is not housetrained and will need a secure ‘Basil proof’ area whilst he gets accustomed to being indoors, our onsite behaviourist is available to work with potential owners as the adjustment period can be a challenging time. Basil will need a high fenced secure garden to explore and plenty of daily exercise.",
-      "Basil is not a dog for first time owners, he requires people with experience, patience and plenty of time to commit to him but he has such a huge amount of potential and a fantastic nature, it is a shame to see him still waiting for the right people to come along. We hope he doesn’t have to wait too much longer and can finally start living his life away from the confines of a kennel. Basil certainly is a very special boy."
-    ]
+    "description": []
   },
   {
     "name": "Bruno 2",
@@ -298,12 +251,7 @@
       "can’t live with cats",
       "can't live with dogs"
     ],
-    "description": [
-      "Bruno is a sweet boy who is needing to be rehomed due to not getting along with the other dogs in the household. He is now looking for his forever home where he can have all of the love and attention for himself.",
-      "Bruno is fully housetrained, knows basic commands and walks beautifully on lead. Bruno is finding kennel life a struggle and is very quiet and reserved at the minute. We think he would prefer a quieter home where he is not left alone for too long and with patient people who will allow him time to rebuild his confidence and settle in gradually. We are told however that once he is comfortable he is happy and playful even if he does jump up sometimes when excited.",
-      "Bruno has been known to be a bit of an escape artist and a secure garden with a minimum of 6ft fences is a must, such a cheeky boy! He does enjoy having a good sniff out and about and his walks are his favourite part of the day.",
-      "Bruno is a lovely boy, we hope he finds a new home soon and can get back to his home comforts."
-    ]
+    "description": []
   },
   {
     "name": "Arthur & Molly",
@@ -314,20 +262,12 @@
     "sex": "Mixed",
     "breed": "Collie Cross",
     "notes": [],
-    "description": [
-      "Arthur and Molly are two terrified strays that were found together, and unfortunately we have had no history on them. They are now looking for a forever home where they can settle as they are both so scared of kennels at the moment. While they are very attached to each other, we can look at keeping them together, or separating them for the right home. It will be beneficial for them to live with another dog.They are looking for homes with owners who are dog-savvy and experienced with nervous dogs.",
-      "Both dogs arrived very scared, they would both hide in the back of their kennel and not want to come out. It has taken kennel staff a long time for them to settle and get them out for very short walks in calm areas. Arthur is more confident then Molly, but both are still very shut down and will need a very dedicated, calm and patient home that can let them settle and come out of their shell in their own time.",
-      "They will accept handling / being stroked but they are very scared of sudden movements and only tolerate being handled. Anyone interested in them will have to be patient and have a hands-off approach until they are more settled and happy with being handled. They are both in good condition, but they did not have a microchip or any information. We guessing they are related, with Molly just being slightly smaller then Arthur – we are estimating they are around 2Years old.",
-      "We have done limited testing with both Arthur and Molly due to how scared they are, but Arthur has met dogs out on walks and is very interested to say hi, we can look at doing mixes with any potential compatitable dogs but anyone interested will have to be dedicated to come up on a couple visits to make sure everyone gets on well. They are currently in the same kennel and will sleep in the same bed together – we do seperate them to feed them as Arthur will eat all of Molly’s food.",
-      "They are looking for a home with older children, that can give them space when the dogs need it and not overcrowd them. They are a big flight risk at the moment, so gardens and the home will need to be very secure and any walks will need to be on lead until they are more confident and they have reliable recall. At the moment on walks, they both try and hide under furniture, hedges and against walls. They will need a lot of training and time dedicated to building their confidence outside – as well as needing house training, lead training.",
-      "Molly and Arthur have clearly had sucy a bad start to life and we hope they both find a home soon so they can have some home comforts and enjoy life. They are both incredible dogs and have so much potential for the right home.",
-      "Please include plenty of information on your application so we can try and find them the best home for them."
-    ]
+    "description": []
   },
   {
     "name": "Harri",
     "url": "https://ncar.org.uk/animals/harri/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2026/10/IMG-20261020-WA0018-scaled.jpg",
+    "image": "https://ncar.org.uk/wp-content/uploads/2026/12/IMG_3731.jpeg",
     "status": null,
     "age": "2Years Approx",
     "sex": "Male",
@@ -337,13 +277,7 @@
       "can't live with dogs",
       "can't live with young children"
     ],
-    "description": [
-      "Harri is a cute little dog that came to us as a stray, we sadly have no history on him but he is now looking for his forever home where he can have lots of walks and attention!",
-      "Harri enjoys his walks and will happily plod along with you once he knows you, he really seems to enjoy exploring and sniffing everything! He walks well on lead, but due to his breed, care will have to be taken when walking him during hotter weather. He is still under assessment and has been a little bit grumpy when overhandled and occasionally when meeting strangers. Harri would not enjoy living with children but older teens 16+ could live in the home providing they understand that Harri does need his own space at times.",
-      "Harri will happily ignore most dogs on walks, but will interact if allowed and can be quite intense and playful, he may be a bit too boisterous and tense so we are looking for a home as the only dog.",
-      "We are unsure of his age as this information wasn’t on his microchip. Please have a research about frenchie breed and health issues before applying. He does have a large skin fold over his nose, which will need regular cleaning and he can be a bit nervous of this area, so patience and some training is needed for this.",
-      "Harri is a nice boy and will need time to settle once in a quiet home and with understanding owners that give him the space he needs. We are sure that Harri will be a sweet and affectionate boy once he has built a bond with his owners."
-    ]
+    "description": []
   },
   {
     "name": "George – Working with potential owners",
@@ -359,13 +293,7 @@
       "friendly with strangers",
       "good on the lead"
     ],
-    "description": [
-      "George is a very friendly, happy boy that came to us as a stray, we sadly have no history on him but he is now looking for his forever home where he can be spoilt!",
-      "George has been very friendly since he arrived, he’s very excited to meet new people. He loves his walks and will happy walk with you, exploring and sniffing everything! He walks well on lead but does occassionally pull but generally he is a great boy. He is still under assessment but he can live with children 14+, but this will depends as we contiune getting to know him.",
-      "George will happily ignore most dogs on walks, but will interact, everything we have seen so far has been positive. We think he’ll prefer having all the attention though in his next home, as he is a very affectionate lad and just wants fuss! We can look at potentially doing mixes with a compatitable dog.",
-      "Generally he is a playful boy, who has become a favourite quickly with volunteers. He likes playing with toys and settles well in his kennel. We do not know what he is like with cats.",
-      "We are unsure of his age as this information wasn’t on his microchip. Please have a read into the breed temperament before applying."
-    ]
+    "description": []
   },
   {
     "name": "Bruce",
@@ -380,14 +308,7 @@
       "good on the lead",
       "isn't toilet trained"
     ],
-    "description": [
-      "Bruce is a sweet older man, who sadly got returned to the rescue due his owner passing away. We really hope he finds a home soon as he’s a sweet gentlemen who wants to get back to some home comforts.",
-      "Bruce is a very gentle boy, who walks lovely and just wants a loving, warm home to curl up on the sofa and have lots of fuss. He walks very well on lead and is a pretty chilled lad.He hasn’t been used to being left alone and may have some separation worries, so would love someone to be around most of the time for company.",
-      "Being an older boy, he would love a calm and quiet home with older teenagers. He has lived temporarily with another dog, but he can be reactive with larger, boisterous breeds. He could potentially be homed with a small, calm dog who will let Bruce settle, but equally he would love a home where he can have all the attention as the only dog.",
-      "He doesn’t have an established recall, and does have prey drive so his new home should keep him on lead in any busy, or unsecure places.",
-      "He can have accidents in the house which has been throughout the night, but has been clean throughout the day, so please bare this in mind when applying.",
-      "He’s quite confused since being back with us and would love nothing more than a comfy sofa to cuddle up on.We really hope he finds a home soon."
-    ]
+    "description": []
   },
   {
     "name": "Dominik",
@@ -402,16 +323,7 @@
       "is toilet trained",
       "can't live with dogs"
     ],
-    "description": [
-      "Dominik originally arrived with us as a 14 week old puppy. He was adopted out but recently was returned to us as he wasn’t getting on with the other dog in the home. He is now looking for his forever home.",
-      "Dom is a sweet, but nervous lad that is quite bewildered here at the rescue. He is settling with staff but he can be nervous with new people and places. He will need a quiet home where he can gradualy settle and take things at his pace. He is looking at an adult only home at the moment due to his nervousness, we will reassess this as we get to know him.",
-      "Dom is looking to be the only dog in the home due to his behaviour with the previous dog. He hasn’t had much exposure when it comes to seeing or meeting other dogs on walks so he requires slow positive socialisation gradually over time. He can be vocal towards dogs if he is unsure, but with the correct handling and guidance, he will pass dogs unfazed.",
-      "He wasn’t walked on lead very much in his previous home so can be strong at times, so is looking for a confident new owner to put time into improving his lead work and basic training requirements.Due to his breed, we are looking for an experienced person who understands the general traits of the breed regarding guarding tendancies and correct handling when out and about on walks.",
-      "Dom travels well in the car and is fine at the vets, but can be nervous of his nails being trimmed, so requires a certain amount of desensitisation to make him more comfortable. He likes his toys and will happily chase a ball whilst enjoying a good run around in the paddock. He does have a pray drive and will chase squirrels and cats, but will generally ignore most livestock.",
-      "He had his cherry eyes operated on recently but unfortunately they have re-occured. This is purely cosmetic and doesn’t affect him at all and further information on this will be given to anyone interested.",
-      "He likes to sleep in the day and is a fairly chilled lad, who would love a big comfy sofa to himself.",
-      "We hope he finds his new sofa companion soon.."
-    ]
+    "description": []
   },
   {
     "name": "Robin",
@@ -427,15 +339,7 @@
       "can't live with dogs",
       "can't live with young children"
     ],
-    "description": [
-      "Robin is a very sweet, scared boy that arrived as a stray. He sadly arrived terrified and shut down. It has taken a little while for staff to build trust with him but he’s now out and about and enjoying his walks. Robin has been incredibly tolerant with new things and has allowed us to touch him as needed – to pick him up and put a lead on him. But he does still freeze during these interactions as he is still very afraid, any new owners will need to start with a hand-off approach until he is more densensitise to being handled.",
-      "He is becoming more settled with staff now, and definitely has his favourite staff members who is happy to see. He enjoys his food and treats and has started greeting us at his kennel door in case we’ve got something to eat.",
-      "Robin is looking for a calm and patient home where he can settle and build confidence in his own time. Potential owners should be aware that it’s likely going to take a long time for him to fully come out of his shell and not force interactions or affection onto him (no matter how cute he is!). We can advise anyone interested in him on slow introductions / handling etc. He is a very timid boy who will hopefully settle with the right home, where respect is shown for his own space, and hopefully become a happy and friendly boy.",
-      "Robin has met dogs out and about and does appear to enjoy their company but we have not been able to fully test this due to how shut down he is. He could potentially live with another calm dog, that can help to build his confidence but not overwhelm him. We would need to do a couple of mixes here at the rescue to make sure the dogs are compatible. Alternatively he could go as the only dog, but it is important he gets plenty of socialisation when he is ready.",
-      "As he is still quite shut down here at the rescue, it will take a while for him to settle with new people in a new home so this may be a long process to build up his confidence and trust. Anyone interested in him will have to come up to the rescue to meet Robin over several visits so that he can get familiar with them.",
-      "We do not know what he is like with cats. He can live with children 14+ that can respect his space and not push him while he is settling. Ideally he is looking for a calm, quiet home to settle into home comforts.",
-      "We know he is a very handsome boy and think he will be popular but please only apply if you meet the requirements and include as much information so we can find him the most suitable home."
-    ]
+    "description": []
   },
   {
     "name": "Stella",
@@ -449,13 +353,7 @@
       "friendly with strangers",
       "can't live with dogs"
     ],
-    "description": [
-      "Stella is a friendly, active girl that was sadly returned to the rescue as the previous owners were struggling managing her behaviour. She originally came here as a stray in 2025.",
-      "Stella is a happy, energetic girl that enjoys her walks and being out and about sniffing. She can be strong on lead, so her new owners will need to be able to manage her strength and put work into her training. She is Gen-con trained so this helps with her strength and manage her reactivity. She is looking for a home as the only dog due to her behaviour in her previous home.",
-      "Generally she is a great girl, that likes her walks and playing with toys and balls. She is treat orientated, so this will help with any training and she is eager to learn so would be amazing to teach her tricks etc!",
-      "Stella can be rehomed with older children that will respect her space but get involved with training and ball games! She can be an independent lady who likes to do her own things. She can be left up to 4hours with no issues and would be a good girl in the home, housetrained and travels well in the car.",
-      "We hope she isn’t waiting too long for a new home as it is sad she has been returned to the rescue at such a young age."
-    ]
+    "description": []
   },
   {
     "name": "Brock",
@@ -470,12 +368,7 @@
       "friendly with strangers",
       "can't live with young children"
     ],
-    "description": [
-      "Brock is a happy, playful lad that came to us as a stray. Sadly we had no history or previous owners that got in touch so we don’t know much about him. He is now looking for a forever home.",
-      "Brock was handed into a local vets as a stray, and he was very nervous and frightened, and was growly with staff but since coming to NCAR he has settled well and become quite a friendly boy. He can initimated by new things but generally takes things in his stride! He can be nervous of being over handled or restrained (such as at the vets), so he will need owners that can be calm and patient around him until he settles in his new home. He is looking for an adult only home because of his nervous behaviour and we can go into this more with anyone interested.",
-      "Generally he is a good boy who loves a play and will happily chase balls and toys. He’s eager to learn and loves a treat so this will be a great help with his training. He is strong on lead so he will need owners that can physically manage him and put in the work to train him. It would be a great help that his new owners that experince with larger breeds like Brock, but not essential.",
-      "Brock is friendly with dogs and is happy to interact with them out and about. We are still testing him around dogs but we think he’ll best being an only dog in the home as he is a strong, larger dog that needs 1-2-1 attention and training to build his confidence. We will continue to assess him and can look at rehoming him with another dog pending on a suitable home. Please provide lots of information in your rehoming form."
-    ]
+    "description": []
   },
   {
     "name": "Kermit",
@@ -491,13 +384,7 @@
       "good on the lead",
       "is toilet trained"
     ],
-    "description": [
-      "Kermit is a very sweet, friendly bully cross that came to us as a stray. Unfortunately this means we have no history on him, but he is now looking for his forever home where he can be thoroughly spoilt!",
-      "Kermit has become everyone’s best friend since his arrival, he loves a fuss and is very excited to meet new people, although can be unsure of younger children.We feel a home with children aged 12+ would suit him best.",
-      "He can be quite strong on lead, so will require time spending to work on his lead skills. He does enjoy his walks and is eager to be out and about, so would suit a home that can give him plenty of walks and playtime in the garden. Due to being a flat faced breed new owners will need to take care in the hotter months.",
-      "Since arriving with us, Kermit will pull towards other dogs to meet, he is very tense and unsure when he does interact.This behaviour is down to lack of positive social skills learnt as a puppy so is looking to be the only dog in the home, but to build his socialisation gradually over time to make him more comfortable to greet dogs.",
-      "Generally he is a great lad that we hope finds a home soon. He seems to be quite attached to people so he’ll be better suited to a home where he won’t be left alone for long periods."
-    ]
+    "description": []
   },
   {
     "name": "Oakley",
@@ -515,14 +402,7 @@
       "can’t live with cats",
       "can't live with dogs"
     ],
-    "description": [
-      "Oakley is a friendly, sweet greyhound who sadly arrived to the rescue as a stray. This means unfortunately we have no history on him. We hope he finds his forever home soon as he can have some home comforts.",
-      "Oakley is a friendly boy with everyone he has met so far, he’s a gentle giant but does like to jump up for a quick kiss! He walks very well on lead for his size, only slightly pulls when there is something interesting. He will need owners that can manage his size but generally he is a very well behaved boy.",
-      "We are looking at rehoming Oakley as an only dog as he can be a little nervous of dogs and we think he’d love to have all the home comforts to himself. He can be react to dogs on walks and can be a little intimidated of them when they’re barking or too boisterous. He is easily distracted with treats and does listen to you. He would love walks in quiet areas and a nice garden to play in. Based on his breed, he cannot be rehomed with cats. He also loves playing with toys, and enjoys playing off lead chase with a tennis ball in our paddock.",
-      "Oakley can be rehomed with children 12 + as he is a very sweet boy who loves cuddles and affection, but any children will need to respect his space while he is settling in the home. Typical for lurchers, but they do like spending time with people and he’ll be more suited to a home where he won’t be left alone too long.",
-      "His age is an estimate, unfortunately there was no date of birth on his microchip. Oakley does have issues with his legs, he is currently on daily paracetamol for some discomfort. We can go into his medical history more with anyone interested. We hope this doesn’t put anyone off as he is an amazing boy who very much wants some sofa cuddles and fusses.",
-      "Generally, he is a great lad who is already becoming a favourite with staff so we hope he isn’t here too long."
-    ]
+    "description": []
   },
   {
     "name": "Bella 1",
@@ -537,20 +417,14 @@
       "friendly with strangers",
       "good on the lead"
     ],
-    "description": [
-      "Bella is a stunning girl who has come into our care as a stray, despite our efforts of contacting a previous owner we sadly have had no information on Bella so do not know much about her history. She is a sensitive girl who is finding kennel life difficult so we really hope we can get her out into a lovely home soon.",
-      "She has been friendly with people since her arrival and is a sweet girl. She loves being out and about on walks and is looking for a home where she can get daily exercise. She loves running around and playing in our secure paddocks and generally walks well on lead, but can be strong at times.",
-      "Bella is looking for a home where she won’t be left alone for long hours and with owners who will take things at her pace and input a steady routine and boundaries to help her settle into her new environment. She can be anxious at times so will benefit from a routine and lots of mental and physical exercise.",
-      "Bella cannot be rehomed with cats or small furries. She is looking for a home as the only dog, as she can be reactive on walks and struggles with getting overwhelmed when there are too many dogs. She will benefit from being walked in a quiet area and building to busier / more active areas.",
-      "She is looking for a home with sensible children aged 15+ in her next home. We will continue her assessments whilst she is with us, she will suit a Lurcher-savvy home and we really hope she doesn’t have long to wait as she has so much potential."
-    ]
+    "description": []
   },
   {
     "name": "Sienna",
     "url": "https://ncar.org.uk/animals/sienna/",
     "image": "https://ncar.org.uk/wp-content/uploads/2026/07/81142873-d71a-4728-bb0f-e82d04f54398-e1786625869355.jpeg",
     "status": null,
-    "age": "",
+    "age": "2 years old",
     "sex": "Female",
     "breed": "Boxer cross - 32kg",
     "notes": [
@@ -559,41 +433,7 @@
       "is toilet trained",
       "can't live with young children"
     ],
-    "description": [
-      "Sienna is a lovely girl who arrived with us as a stray, so sadly we have no background information on her. She has taken some time to settle into kennels and can be quite overwhelmed by it all – she is now coming out of her shell with staff and volunteers more and more so we feel she is ready to start the search for her forever home.",
-      "Sienna is a stunning, cheeky girl who likes being out and about on walks. She can be very strong on the lead currently so anyone interested in rehoming her must be physically capable of managing a large strong dog whilst she settles and her training is worked on further. She is bouncy and excitable once she gets to know you.",
-      "We have started to introduce her to other dogs and she has been generally unphased by them when walking past them on walks, and has been friendly with the ones she has met so far. We feel that she does have potential to live with a compatible dog as long as introductions go well here at the rescue and new owners are dog-savvy and experienced.",
-      "Sienna has shown to have a very high prey drive so cannot be rehomed with cats or small furries, and care must be taken when out on walks. We are looking for an adult only home at the moment for Sienna as she is still quite timid and shut down, this may change as we continue to assess and get to know her.",
-      "We really hope a lovely home comes along for her soon 🙂"
-    ]
-  },
-  {
-    "name": "Velma",
-    "url": "https://ncar.org.uk/animals/velma/",
-    "image": "https://ncar.org.uk/wp-content/uploads/2026/03/2E9A2627-7DB3-4E6C-AFF3-15336A6056A0-e1773158027222.jpeg",
-    "status": "Reserved",
-    "age": "4 years 5 months",
-    "sex": "Female",
-    "breed": "Thai Ridgeback",
-    "notes": [
-      "can live with older children",
-      "friendly with dogs",
-      "friendly with strangers",
-      "good on the lead",
-      "is toilet trained",
-      "can’t live with cats"
-    ],
-    "description": [
-      "Velma is a truly special girl who, sadly, was left all alone on our rescue driveway. Understandably, it took her a little time to learn to trust us, but once she realised she was safe, her beautiful personality began to shine through. She has blossomed into the sweetest, gentlest and most affectionate girl who simply loves being around people and soaking up all the attention she can get!",
-      "Velma is currently enjoying life in a foster home, and her foster family have nothing but wonderful things to say about her. She loves heading out for nice, long walks and would make the perfect companion for someone who enjoys getting out and about on exciting adventures. Even better if those adventures include a little pit stop at a dog-friendly café, something Velma thoroughly enjoys! But don’t be fooled into thinking she’s always on the go, because this girl is just as happy curled up on the sofa, enjoying a cuddle. Her foster family describe her as a real snuggle bunny, and we can certainly see why!",
-      "Although Velma doesn’t currently live with children, she has been lovely with the children she has met out and about. We feel she would be best suited to a home with children aged 10 and over, who understand the importance of giving her space when she needs it and would enjoy being involved in her training. Velma has also been making some lovely doggy friends on her walks and has been happy socialising with them. We feel she could potentially share her home with another dog of a similar size and energy level, subject to successful introductions here at the rescue.",
-      "Sadly, Velma has already been through more than any dog should have to endure in her short time with us. Not long after arriving at the rescue, we discovered she had a rare condition called Dermoid Sinus, which, if left untreated, can affect the spinal cord. Thanks to the incredible generosity of our supporters, along with the expertise of our vets and specialist veterinary team, Velma was able to undergo the lifesaving surgery she needed and has since been given a clean bill of health.",
-      "Velma also has sensitive skin, which is currently managed with monthly injections at our vets. The good news is that, once adopted, she can continue receiving these injections at NCAR. We are more than happy to provide her future family with further information and advice about both conditions, so they can feel fully supported in caring for their special girl.",
-      "We know that when people Google Velma’s breed, they may come across information that paints a rather unfair picture. But please, don’t judge this girl by her breed or by what you read online. Velma is a wonderful reminder that every dog is an individual, and her gentle, loving nature speaks for itself. All she wants is the chance to show someone just how much love she has to give.",
-      "Velma has been let down before, and now it’s her turn to find the family who will cherish her forever. A family who will take her on adventures, share their sofa, enjoy plenty of cuddles and, most importantly, give her the safe and happy life she deserves.",
-      "All Velma is asking for is someone to take a chance on her. In return, you’ll gain a loyal, loving companion and a whole lot of snuggles. We truly believe that giving this special girl a chance will be one of the best decisions you ever make.",
-      "Could you be the one to give Velma her happily ever after?"
-    ]
+    "description": []
   },
   {
     "name": "Bruno 1",
@@ -607,10 +447,7 @@
       "friendly with strangers",
       "good on the lead"
     ],
-    "description": [
-      "Bruno is a handsome boy who unfortunately found himself back with us due to his behaviour in the home.He is a friendly boy, who loves spending time out and about on adventures. He is super clever and, being food focused, wants to learn new things.Bruno loves nothing more than sitting having cuddles with you, especially if it means a treat may end up his way!He has been good around other dogs and mixes really well on lead.We are looking for Bruno to be the only pet in the home due to his behaviour requirements, but to keep him well socialised with other dogs when out and about on walks.Bruno is also looking for a quiet, adult only home with no visiting children.He can be very strong willed and is looking for a new owner who is very experienced with large breeds where strict rules and boundaries will need to be put into place to give him the best chance.",
-      "Bruno was displaying guarding behaviours when it came to his owner leaving him alone, where he would bark and get very distressed, so is looking for someone to be home a lot of the time, then slowly build up over time to leave him for short periods.His guarding behaviour was also displayed if someone wanted to either enter or leave a room and he would choose to guard doorways to stop anyone passing.This is something that we know can be worked on, with someone willing to put the time and effort into him and we will offer behaviour support with him.Bruno is looking for someone to put their everything into giving him the safe and stable home that he deserves."
-    ]
+    "description": []
   },
   {
     "name": "Shelby",
@@ -627,13 +464,7 @@
       "can’t live with cats",
       "can't live with dogs"
     ],
-    "description": [
-      "Shelby is a stunning girl who originally came to the rescue as a stray earlier this year. She was adopted out but sadly returned due to the owners struggling with her behaviour.",
-      "Shelby is a super friendly, playful girl who has been so friendly with people from when she first arrived as a stray! She’s a confident girl who loves being out and about exploring and she loves her walks! She can be quite strong on lead, we did start gen-con training her when she first arrived to kennels. She will need strong owners but she is manageable.",
-      "Shelby arrived as a stray so unfortunately had no previous history on her, but with her short period in a home, we have found out more about her. She was sadly returned for a couple reasons, but these are manageable areas which we can explain to anyone interested. In the home she would get quite excitable and start mouthing her owners, and off-lead she would be quite protective of her ball/toys around other dogs. Because of this we are currently looking at re-homing her as the only dog in the home and with older children 16+. We will be reassessing Shelby while she is with us again. Also, Shelby did snap in the home, this was while she was getting treatment for an injury. Again, we can explain this behaviour and how to manage Shelby in the home.",
-      "Generally Shelby is a great girl who does need some boundaries and correct handling in place in the home. She is generally friendly with most dogs, house trained, travels well in the car and settles well in the home.",
-      "We hope her previous behaviour doesn’t put people off as she is a very affectionate, gorgeous girl who would make an amazing companion to the right family. We hope she isn’t in kennels long and is back to home comforts soon."
-    ]
+    "description": []
   },
   {
     "name": "Nugget",
@@ -649,12 +480,7 @@
       "is toilet trained",
       "can't live with dogs"
     ],
-    "description": [
-      "Nugget is a friendly, energetic bully breed that arrived as a stray in March 2025. She was adopted last year, but has sadly been returned due to her behaviour in the home.",
-      "Nugget is a friendly girl with everyone she meets. When she first arrived at the rescue, she was very playful and cheeky, she loved our off-lead paddock and playing with toys. She was friendly and always wanted to say hi to people during her stay in a home. She lived in an adult only home, and reportedly fine around kids outside of the home, but due to her coming in as a stray and her adult-only previous home, we are looking at a home with adults only. We can reasses this for the right home with older sensible children.",
-      "When Nugget arrived to the resuce, we did some testing with her around dogs and it was mostly positive. She was friendly, but could be quite intense and unsure if they reacted to her. She was sadly returned to the rescue due to biting two dogs. We can go into more information with anyone interested in her. Her previous home said she would be interested and want to interact with other dogs, but if they reacted/snapped at her, she would react. Again, we can provide more information on her previous behaviour and how to manage this behaviour in the next, and hopefully forever, home.",
-      "She can be strong on lead, but has improved since last year. She is house trained, both here and in a home, travels well in the car and is well behaved at the vets. Generally she is a fab girl, she’s very playful with toys, loves people and can be a funny, crazy girl! We hope someone is able to work with her and see her amazing potential."
-    ]
+    "description": []
   },
   {
     "name": "Nova",
@@ -668,13 +494,7 @@
       "can live with older children",
       "can't live with young children"
     ],
-    "description": [
-      "Nova is a stunning girl who has come into us as a stray, she had no microchip so we have been unable to trace her owners and nobody has come forward to claim her so is now looking at a loving new home.",
-      "She can be timid at times but has been building bonds with the kennel staff and has started to come out of her shell – she is a playful, silly girl when she is comfortable with you! She is very nervous and reactive with new people, and will bark, but this is a fear response. However, she will need a home that doesn’t have many visitors or no visiting kids. She can be strong on lead so will need owners that can handle her, but generally walks well. We have started Gen-con training her but this will need to be continued in the home. Again she can be skittish if something scares her on her walks, this can be very random things such as a plant pot that is in a new place. She is a big whimpy pants at heart, she doesn’t know her size!",
-      "We are still testing her with dogs at the moment as she can be quite timid and nervous. She can be reactive with larger or more vocal dogs, again she can be quite strong on lead when she’s reacting so we are looking at rehoming her as the only dog. We have no history on her with cats. She is looking for a home with older sensible children 16+ that can get involved with her training and give her space to settle.",
-      "Generally she is a gorgeous girl who we hope finds a home soon as she really deserves somewhere to settle. Please bear in mind that Nova is a large dog, around 35-40kg. Nova will require owners that can continue putting time and effort into her ongoing training and socialisation.",
-      "We believe we may know of her history and think she may have been a outdoor guard dog. Please research owning a guarding breed as she may be more suitable to having her own space in the home, specifically a conservatory, outhouse, utility room etc, where she can settle on her own and have access to the outside. She may settle in a normal home environment but she is very skittish and nervous of enclosed spaces and new things so it will be a working process. Staff and volunteers that know Nova absolutely adore her, she is cheeky and funny, so we really hope she gets some interest soon and someone sees her amazing potential. She will need multiple visits to build a bond with Nova."
-    ]
+    "description": []
   },
   {
     "name": "Callie",
@@ -690,12 +510,7 @@
       "can't live with dogs",
       "can't live with children"
     ],
-    "description": [
-      "Callie is a pretty girl who was rehomed from us in 2024. She has recently been returned to us due to a change of circumstances in the home, and Callie becoming too much for her owner to handle as a result of this. She doesn’t cope well in kennels so we really hope we are able to find her the right home soon. She came into us as a stray orignially so we don’t have previous history before 2024.",
-      "Callie is a sensitive girl who is looking for a home with owners who are used to managing dogs with some behavioural issues – in general Callie is well behaved in the home, she is fine to be left alone for a few hours and isn’t destructive, is fully house trained and is fine to be handled all over by people that she trusts. Callie sadly isn’t good with strangers in the home/out and about or other animals so is looking for a specific type of home due to this. She can be reactive and stressy on walks in busier areas so will be best living in a quiet area, her previous owners would also hire a secure paddock for her twice a week which she loved.",
-      "Callie needs owners who are physically capable of handling her and are willing to work on her issues with her with our support. She is more wary of men than women due to past experiences. She is food motivated which helps with her training and she really does have a lot of potential with the right owner.",
-      "Callie is looking for a home as the only pet in an adult only home as this is what will suit her best. Callie loves running around in our secure area on site, especially playing with toys! When you know her, she is incredible affectionate and sweet. She’ll happily sit on your lap for cuddles and of course, treats are her favourite thing! She is quite a stressy girl in kennels so we hope a home comes along soon."
-    ]
+    "description": []
   },
   {
     "name": "Bunny",
@@ -712,13 +527,7 @@
       "can’t live with cats",
       "can't live with young children"
     ],
-    "description": [
-      "Bunny is a lovely girl who has come into our care as a stray and no one has come forward to claim her, so she is now up for adoption and looking for a new home.",
-      "Sweet Bunny only has three legs – this doesn’t hold her back or phase her at all! She is a very confident and bouncy girl and everyone is surprised about her missing leg and her age (7)! She is a friendly girl who loves meeting new people and giving hugs + kisses she can be boisterous at times so we feel she will be best suited to a home with sensible and confident children aged 14+. She can jump to head-butting height so anyone interested in her will have to tolerate her bouncy nature, and encourage training to calm down.",
-      "We feel that she will thrive as the only pet in the home, she can be reactive on walks but we think she just likes to bark and does settle down after a while. She will need socialision to reduce the reactivity and work on her lead work around dogs. Due to us not having any history on Bunny she is looking for a cat free home.",
-      "She loves her walks and being out and about so will require daily exercise in her next home. She can pull on lead at times so will need more work in this area, she will need owners that are strong and fit enough to put in the work of training and providing plenty of exercise. She will need mental stimulation too as she sometimes struggles on her other legs (due to the loss of her front leg).",
-      "Bunny is a bit bonkers but she is a favourite and she will be a cheeky, funny girl in the home. We really hope she finds a new home soon so that she can get back to enjoying home comforts 🙂"
-    ]
+    "description": []
   },
   {
     "name": "Jinx",
@@ -736,13 +545,7 @@
       "can't live with dogs",
       "can't live with young children"
     ],
-    "description": [
-      "Jinx is a lovely boy that came to us as a stray. Unfortunately no one came forward to claim so we have no history on him, he did find a new home but has been returned and is now looking for a new home. He was returned to us due to some of the behaviours he was showing – his new owners found that he can struggle being alone and can be reactive to other dogs at times, and can be unsettled on walks in the dark. He has been introduced to some dogs and has been fine with them – he will need owners who can continue his socialisation and won’t leave him alone for long. We can explain more to anyone interested in rehoming him.",
-      "Jinx is a very sweet lad, he is friendly with people and enjoys his walks, he loves a nice calm walk where he can do plenty of sniffing. He would be best suited to a quiet home where he can settle at his own pace and be walked in a calm/quiet environment. He can be rehomed with sensible teenagers 14+.",
-      "Jinx is looking for a home as the only pet with owners who have plenty of time to dedicate to him. He has so many amazing qualities and is a clever boy. He knows sit, paw, spin and jump for treats. He is fully house trained and is generally well behaved in the home. He is good with visitors and travels well in the car.",
-      "Jinx cannot be rehomed with cats or small furries.",
-      "We really hope someone comes along soon as he is a little stressed being in kennels and he really wants a home with all the comforts."
-    ]
+    "description": []
   },
   {
     "name": "Crosby",
@@ -757,15 +560,7 @@
       "can't live with children",
       "medical issues"
     ],
-    "description": [
-      "Crosby is a handsome lad who came into our care as a stray, he was very scared and defensive during his first few days here so we have taken our time to get to know and assess him and now feel that he is ready to start the search for the right forever home.",
-      "He is a nervous lad with new people, but once he likes you, he’s your best friend. He loves treats and playing with you. His new home would need to be a quiet adult only home with people who are confident and experienced with dogs. He can be wary of new things and people, so he will need slow introductions to new things, and gradual introductions with people. It would help for him to be in a home that doesn’t have many vistors.",
-      "Crosby is a cheeky lad that everyone that mets him ends up loving him! He is a very silly boy, who likes when you blow rasberries at him and he loves the going on walks at the beach. He isn’t the smartest boy and can be silly and clumsy, but that’s all a part of the Crosby charm!",
-      "In general Crosby is quite a chilled low energy boy but he does love his walks and being out and about exploring. He does have bad legs and struggles with long distance walks / or difficult terrain, we can explain this to anyone interested in him, but sadly this will be a long term issue and affect his welfare as time continues. To manage this he would need short walks daily and potentially look suppliments to help with aches and pains. We hope this doesn’t put people off as he is a such a happy lad, and his legs doesn’t seem to bother or limit his enthusiasm.",
-      "He is looking for a home as the only pet and will need owners that are dedicated to being patient with him and working with him to help him grow in confidence further and thrive. He likes toys and is food motivated which will help with his training. Crosby can get over-excited at times and has mouthed arms on a few occasions so we will continue to assess him and work with him on this during his stay with us.",
-      "Crosby can be strong on lead so needs owners who are physically capable of handling him. He is looking to be the only pet in the home as he can be hit and miss when meeting dogs here on site. Anyone interested in rehoming Crosby must be willing to visit him a few times at our site in Trelogan to build a bond before taking him home. We know his rehoming requirements probably come across as being limited and specific but we have to get it right for him.",
-      "We really hope the right home comes along soon for him :)."
-    ]
+    "description": []
   },
   {
     "name": "Taz",
@@ -776,13 +571,7 @@
     "sex": "Male",
     "breed": "Collie x Staffie",
     "notes": [],
-    "description": [
-      "Taz is a wonderful boy who has sadly been with us for a few years now, he was originally signed over due to his owners ill health. We did find him a new home and he was in this home for 8 months but then was sadly returned to us as he had started to show some guarding issues in the home when new people have reached forward and tried to stroke him. We have also seen this behaviour from him here on site, but he has improved massively during his stay with us. He is happiest when with his trusted handlers and is a loyal boy who will make an amazing companion to the right person.",
-      "Taz can be a little unsure of new people to start with but really doesn’t take long to get used to them, but he is looking for a home with someone that will respect that he generally isn’t the type of dog that wants to meet and be interacted with by strangers when out and about. Anyone interested in rehoming him would have to be willing to come and visit Taz a few times to build up a bond before taking him home. Once a bond is formed and his personality starts to show, he is such a comical boy who is lots of fun and has lots of character. He needs a calm adult only home.",
-      "Taz is a really clever boy who can respond to basic commands like sit, lie down, both paws, and can also wait on command. He loves water and tennis balls – they are his absolute favourite. Don’t even get us started on tennis balls IN water! He loves to play in our secure off lead areas and is a cheeky lad. He travels well in the car and recently enjoyed an outing to the beach with a member of staff and was brilliant.",
-      "Taz generally walks well on the lead but can be strong at times, especially if he sees squirrels. He needs an owner that will be willing to put some effort into his training and have a calm home and steady routine/boundaries in place as he has spent a few years in kennels.",
-      "Taz does not like other dogs much so a quiet home in a quieter area would be perfect for him to be able to relax and enjoy himself as he loves being out exploring. He has a lot of potential given the right home and we really hope he gets a chance of a forever home soon."
-    ]
+    "description": []
   },
   {
     "name": "Tyson",
@@ -797,12 +586,7 @@
       "can’t live with cats",
       "can't live with dogs"
     ],
-    "description": [
-      "Tyson is a sweet and energetic boy who found himself in our care as his previous owners were unable to devote the time he deserves. He has been with us for a couple of years now, and we really can’t understand why! We really hope he gets a chance of having a forever home soon.",
-      "Despite not receiving any training or being walked on a lead until he came into us, Tyson is eager to learn and has already shown improvement during his time with us. Tyson is a friendly boy with people and will meet his best friends with a big jump and a kiss! He will be a great adventure companion as he is always eager to go for walks and explore new places! However, it’s clear Tyson hasn’t seen much of the outside world as he can be overwhelmed sometimes. However, with a confident handler, he will thrive in a home. Tyson is looking for a home with adults only.",
-      "Tyson isn’t a fan of other dogs and will bark at some especially if they bark at him first, other times he is happy to ignore them and carry on sniffing – he loves quiet walks away from busy areas as he can relax fully then. He can be strong on lead at times so new owners must be able to handle his strength. Tyson is a big lover of toys so would love a garden of his own to play in but requires high fences.",
-      "Overall, Tyson is a wonderful dog with a lot of potential, and we are confident that with a patient, loving, and experienced owner, he will thrive and make a great addition to any family."
-    ]
+    "description": []
   },
   {
     "name": "Lola",
@@ -813,11 +597,7 @@
     "sex": "Female",
     "breed": "Labrador cross",
     "notes": [],
-    "description": [
-      "Lola originally arrived with us as a stray which meant we had no background information on her, she was with us for a few months and then did find a new home but was returned to us after 6 months due to her behaviour in the home.She is friendly with people and loves being out and about exploring on walks – she would walk all day if she could! Her ideal home will have a big secure garden for her to run around and play inbetween her walks.Lola needs further training in a few areas so any new owners must be willing to work on things with her – she is very strong on the lead and is quite an anxious dog in general so any new owners must be able to handle her strength. In her previous home she showed issues around being stroked at times even though she would seek out the interaction initially, she would ask for attention and then at times would panic and snap. This is not a behaviour we have seen from her at all at the rescue and she has been back with us for a few weeks now.",
-      "Lola’s ideal home would be a quiet home with one or two adults only, and with people who are confident with dogs and willing to adjust to a dogs needs. She can be anxious if there are visitors to the home so management will be needed in this area too.Lola is fully house trained and loves to run around our secure paddocks playing with toys. She is looking for a home as the only pet as she can be hit + miss with dogs and doesn’t like cats. Anyone interested in her must be willing to come and visit her a few times to get to know her and build a bond before taking her home. New owners will have our support and will need to be patient with her whilst she settles in and adjusts to her new home.",
-      "We know her rehoming needs are quite specific but we really hope the right home comes along for her soon."
-    ]
+    "description": []
   },
   {
     "name": "Rocky",
@@ -831,13 +611,7 @@
       "friendly with strangers",
       "good on the lead"
     ],
-    "description": [
-      "Rocky is a friendly boy who came into us as a stray. He was found very underweight and scared and no owners have come forward to claim him. We have been spending extra time and love with him to build up his weight and he has become a very affectionate, happy boy.",
-      "Rocky is a sweet boy, who can be very timid of new environments but does look to the handler for guidance. He can be friendly with people and loves a good fuss and a cuddle, but we have noticed he can be nervous and reactive to strangers. This is something we are monitoring and generally he is a friendly lad, but due to this behaviour we are looking for an adult only home.",
-      "He was initially very timid, but has started coming out of his shell with staff and volunteers and we are seeing his cheeky side. He can be jumpy and quite strong on lead, so will need owners that are quite strong. We have started gen-con training him so this helps with his strenght. He will need owners that can manage his weight (he is currently on raw food) and exercise levels, and owners that can help with his socialisation as he does need some confidence building out and about.",
-      "He can reactive to dogs here, he will pass most dogs fine but can get intimiated and barky with dogs that are too boisterous or barky towards him. He will need to be the only dog in the home. Rocky is only young and his first year may have been scary for him since he came to us underweight as a stray, so will need owners that understand this and put in the extra TLC in his new home.",
-      "We hope he isn’t in kennels much longer as he is a very sweet boy."
-    ]
+    "description": []
   },
   {
     "name": "Titan",
@@ -848,13 +622,7 @@
     "sex": "Male",
     "breed": "Labrador x French Bulldog",
     "notes": [],
-    "description": [
-      "Titan is a young, energetic boy who came to us due to his owners change of circumstances. He did find a home but was returned due to them struggling to manage his behaviour. He is a typical teenage dog currently and does try does push boundaries, he needs owners that will be firm but fair with him and input a steady routine and boundaries to help him settle within the home – we will advise on all of this.",
-      "Titan is a sweet, friendly boy who is still young and full of energy. He will be a great adventure buddy where he can go on long walks and have lots of socialisation. He will suit a home where he won’t be left on his own for long periods, and where he can get lots of mental stimulation as well as physical exercise in order to satisfy him.",
-      "He enjoys his toys and playing, travels well in the car and very friendly when meeting people out and about. He can be quite strong on lead initially so will benefit from training in this area. In the home he can be possessive over toys so new owners should be aware of this – again, this is something we will advise on and work with him on during his stay with us. He can also be quite mouthy/grabby when over-excited and over-stimulated.",
-      "Titan is fine passing dogs on walks, but he has never lived with another dog in the home so he is looking to be the only dog as this is what he is used to. He is also looking for an adult only home.",
-      "We hope Titan finds a home soon as he does find kennels quite stressful and he would love a garden to run around and play in. He is still a young boy who needs owners who will be dedicated to putting time and effort into his ongoing training and socialisation."
-    ]
+    "description": []
   },
   {
     "name": "Angel",
@@ -865,14 +633,7 @@
     "sex": "Female",
     "breed": "SBT Cross Malinois",
     "notes": [],
-    "description": [
-      "Angel is a sweet girl who was understandably very nervous when she first came to us after being handed in as a stray, unfortunately nobody has come forward to claim her so she is now looking for her forever home.",
-      "We did manage to get some more info about her from a member of the public which has given us an insight into her background, unfortunately, her past is a sad one. She did recently find a home but was sadly returned a couple of days later due to the owner struggling to manage her when she got overexcited and started heavily mouthing. This beautiful girl requires plenty of patience and understanding after all she has been through.",
-      "She is an extremely loving girl once she gets to know you and loves to give you lots of cuddles! Due to mistreatment when she was younger she can be unsure of new people initially, especially of men but but can be won around quite easily once she knows that you are not going to hurt her. She has sadly had quite a hard life up to now with no stability, and would really benefit from a home with people who will be dedicated to her and her socialisation.",
-      "Angel absolutely loves running around playing with toys, especially tennis balls! She is an energetic girl and will require plenty of physical exercise and mental stimulation in order to meet her needs. She would be the perfect running partner/adventure buddy for someone!",
-      "We have been introducing her to other dogs and she seems to get on with them really well out and about, she can potentially live with another dog as long as introductions went well here at the rescue. Due to her being a timid girl, she is looking for a home with sensible older teenagers.",
-      "We really hope that the right home comes along for her soon as she is struggling with kennel life."
-    ]
+    "description": []
   },
   {
     "name": "Jessie",
@@ -890,13 +651,7 @@
       "can't live with dogs",
       "can't live with young children"
     ],
-    "description": [
-      "Jessie is a sweet girl who was returned to the rescue as her owners were unable to cope with her behaviour. She has sadly been in and out of our care for a few years now so we’d really love to find her the perfect match soon.",
-      "In the home she is described as being perfect, she is fully housetrained, friendly with visitors and loved sunbathing and playing ball in the garden. She is a very cheeky, lovely girl who loves a cuddle and a good run round playing hide and seek! She does love her toys as well, and chasing tennis balls. She will find any bit of sunshine to sunbathe in and likes being wrapped up in her blankets at night.",
-      "She can be quite reactive to other dogs on walks and with dogs passing outside. She is gen-con trained so she is easier to manage once you know her traits and with good lead control, she walks beautifully. When she first came to us, she joined off-lead mixes with multiple dogs and was very playful, however an incident in a home caused her to become very nervous and fearful of dogs. It is larger breeds that Jessie is reactive to, so she needs quitter walks where she can have calmer walks to do plenty of sniffing. We will give full advice and support with this as she settles into her new home.",
-      "So far, she’s had an unsteady few years in kennels so we really hope her next home is her final one. She is a gorgeous girl who will flourish in the right environment. Anyone interested in Jessie will need to come to the rescue a couple times to spend time with her. She is a firm favourite with staff and we love her cheeky side, we hope someone comes to see her soon as she really deserves a forever home.",
-      "Recently Jessie has had a short-term trial in a home, where was very well behaved and was very good passing dogs on walks. With correct handling she is very responsive to training and learning new commands. She travels very well in the car, settles at night and during work hours. She enjoyed napping in the garden and burrowing in blankets on the sofa. Jessie is very nervous and reactive to veterinary treatment, especially areas around her neck, ie, holding her collar and spot-on treatments. We can explain this in further detail with anyone interested."
-    ]
+    "description": []
   },
   {
     "name": "Waffle",
@@ -914,14 +669,7 @@
       "can't live with young children",
       "isn't toilet trained"
     ],
-    "description": [
-      "Waffle is a big striking lad who was handed in as a stray in bad condition, we have no background history on him sadly but have started his assessments now that he is more settled at the rescue, we will be continuing to assess him further during his stay with us but we feel that he is ready to start the search for a suitable new home.",
-      "When Waffle first arrived he was petrified and defensive but we have been working with him and now we see his cheeky, playful side. He was quite underweight when he arrived but he has been gaining weight at a steady rate. His confidence is building around people, and has a few regular volunteers who he loves, but he can be very strong and bouncy when saying hello! He will need owners that are physically quite strong who can handle him, he enjoys giving staff a work out on walks with doing the zoomies!! He clearly has had any training before coming to us so will need a dedicated owner, he is a super clever boy who has just about learned ‘sit’ with us! He does walk well on lead, but will like to play and jump around, but generally he walks very well.",
-      "Initially he can be hand-shy and flinches if you move too quickly around him and he is easily scared by things, loud noises or new enviornments, but he is a generally confident lad who is taking all these new things in his stride. Waffle loves running around in our secure off lead area and is very playful!",
-      "We are still assessing Waffle around other dogs but so far he can be a little timid initially but is very playful once introduced correctly. He is a very big lad who does not know his size, and can become quite humpy with other dogs. We will continue to assess him, at the moment he is looking for a home where he is the only pet in the home.",
-      "We are looking for an experienced home for Waffle – with owners that have Cane Corso (or another similar breed) experience as he can be typical of his guardian breed and is quite strong-willed. He will require owners that will be firm but fair with him and they will need to input a steady routine and boundaries with him to help him settle and thrive. Due to us having no background history on him he will need owners that are willing to train and work with him so that he can reach his full potential.",
-      "Anyone interested in Waffle must be willing to dedicate time to coming up to the rescue to build a bond and get to know him well before he went to his new home. We really hope a suitable home comes along soon for him 🙂"
-    ]
+    "description": []
   },
   {
     "name": "Phillip",
@@ -937,13 +685,7 @@
       "can't live with children",
       "can't live with young children"
     ],
-    "description": [
-      "Phillip is a handsome lad who came into our care as a stray in June 2021, so he has been with us for a long time now bless him. He has been rehomed once but was returned after a week due to his behaviour/showing aggression towards visitors in the home.",
-      "Since Phillip has been with us for so long we know him really well now and do feel that he will make an amazing companion in the right quiet home, he will suit a home with minimal visitors and owners who will be sensible and seperate Phillip if needed when people do come over. He tends to bond to people quite quickly and is generally a friendly lad but he can occasionally take a dislike to some people so any new owners must be confident on managing his strength and reading his behaviour. He is a loyal boy who is a great companion on walks and loves his trusted people. Due to his history he needs a home without children and cannot be around visiting children either.",
-      "Although the above paragraph may come across quite negative – we do have to be honest as we really would love to find him the right forever home, he is currently in his prime years and it is so sad that he has been waiting for so long. He will be the perfect adventure buddy as he loves long walks, playing in water and generally exploring. Here at the rescue he loves running around the paddock and splashing in the paddling pools. Once he gets to know you, he’ll be your loyal companion and will shower you with love and attention. He is looking for a home as the only pet, he is usually good with most dogs he meets but does take the occasional disliking to some. He does have good play skills and with further socialisation we know he will continue to improve.",
-      "Although he has been here for a few years now, please don’t let that discourage you, Phil really is an amazing boy who’s a favorite among our staff and volunteers.",
-      "If you’re interested in adopting Phil, we encourage you to fill in an application form and we can have a chat and invite you for an appointment – please note that he will require multiple visits to get to know him and receive guidance from our behaviour team. Phil has a lot of potential and we’re confident that he’ll make a great addition to the right home. Come meet him and let’s find him his forever family!"
-    ]
+    "description": []
   },
   {
     "name": "Reece",
@@ -959,15 +701,7 @@
       "can't live with dogs",
       "can't live with children"
     ],
-    "description": [
-      "Reece is a stunning boy who came into us after being transferred to us from a pound, they had ran out of space and he was due to be euthanised, so we stepped in to save him and he has been with us since. We would love nothing more than to see him find his forever home!",
-      "He is a really sweet lad who does struggle with kennel life at times. He is really friendly with those that he trusts and definitely seems to think he is a lapdog! He really enjoys being out and about on long walks, or playing fetch in our secure paddock area – he would do this all day if he could!",
-      "Reece can be quite anxious in new situations and around some new people – men in particular. Unfortunately, due to him coming from the pound we have no record of his previous history. Due to this he is looking or a quiet adult only home.",
-      "Reece mixes with other dogs on a daily basis and does enjoy their company on walks. He isn’t keen on sharing his toys though! We think he would be better as the only pet but would benefit from continued socialisation out on walks.",
-      "He is a sensitive boy and does struggle with sudden loud noises, he just wants to hide or cuddle up to you, but is anxious about walking when there is gunshots going off close to the rescue. We have a good routine with him when this happens and he does seek comfort from those that he trusts.",
-      "Reece would thrive in a calm home that can help him learn to stay calm in stressful situations. He is very clever and eager to learn and he adores playing with toys. He needs some training in a few areas, but with the help of an experienced and loving home who the NCAR behaviour team will work alongside, we are sure that he can reach his full potential.",
-      "We hope that there is a loving family out there who can give Reece the second chance he deserves and help him become the best dog he can be!"
-    ]
+    "description": []
   },
   {
     "name": "Dolly",
@@ -981,12 +715,7 @@
       "can't live with dogs",
       "can't live with children"
     ],
-    "description": [
-      "Dolly is an anxious girl who came to the rescue as a stray. She was rehomed but was sadly returned to us due to her owner struggling to manage her nervous behaviour when out on walks.",
-      "When Dolly originally came into us she was absolutely terrified on arrival and took some persuading to become friends. She is very food motivated so we have been working on her issues with strangers by everyone she meets giving her lots of treats. This will continue to be a work in progress when she goes to a new home.",
-      "She does lack confidence when out walking and is easily spooked by a variety of different things, and she can take some persuasion to get her walking. Off lead in our paddock, she is super playful and loves burning off some steam! Dolly does get very anxious of other dogs, and although we have started to work on this with her, we would be looking for a home as the only pet in a home and this work will need to be continued. All advice and help will be given by our behaviour team here at NCAR.",
-      "Due to her nervous nature, Dolly is looking for a home without children living in the home or visiting. She needs a home with owners who are calm and confident and can build Dolly’s self esteem. Underneath her fear – she is a sweet girl who deserves a second chance!"
-    ]
+    "description": []
   },
   {
     "name": "Sadie",
@@ -997,12 +726,7 @@
     "sex": "Female",
     "breed": "Collie cross Rottweiler",
     "notes": [],
-    "description": [
-      "Sadie is a lovely girl who has been returned to the rescue after her owner sadly passed away and the family member who was looking after Sadie didn’t feel that they could give her everything she needs, so she is now on the hunt for a new home.",
-      "Sadie is a very clever girl who knows various commands and loves to learn. She can be nervous of some new people (men in particular) and doesn’t like bikes so needs further training and socialisation in these areas. She is well behaved in the home and has good manners which include not getting on the sofa unless invited, she is completely house-trained and travels well in the car. She likes being out and about exploring and is used to daily walks.",
-      "Sadie is looking for a home as the only pet as this is what she has been used to. She is looking for owners that are willing to put time and effort into her training and socialisation as she does have a few things that need working on, this work has started here at NCAR but will need continuing when she goes to her new home. Full behaviour advice and support will be given to anyone that is interested in Sadie.",
-      "Overall she is a really loving girl and we hope a suitable home comes along soon for her."
-    ]
+    "description": []
   },
   {
     "name": "Gizmo",
@@ -1017,13 +741,7 @@
       "friendly with strangers",
       "can’t live with cats"
     ],
-    "description": [
-      "Gizmo is a really handsome boy who came into our care as a stray, unfortunately nobody came forward for him so he is now looking for his new forever home.",
-      "He is a friendly boy and enjoys meeting new people and getting lots of attention. He is an energetic boy and really loves a good run around in the secure paddocks here at NCAR, he loves playing with toys and playing fetch, it is probably when he is at his happiest!",
-      "We have started introducing him to other dogs and he has been interacting well with them after the correct introductions have been done. When he see’s them out and about, he can get a little frustrated at times but this is improving daily and we will continue to work with him whilst he is with us, but for now he is looking for a home where he is the only pet.",
-      "He is ideally looking for a home where he won’t be left for long hours as we do feel that he may potentially suffer with some separation anxiety. He can be homed with sensible older children aged 14 years + who are happy to get involved in his training.",
-      "We really hope he finds his forever home soon as he is struggling with kennel life."
-    ]
+    "description": []
   },
   {
     "name": "Tyga",
@@ -1040,14 +758,6 @@
       "can't live with young children",
       "isn't toilet trained"
     ],
-    "description": [
-      "Tyga is a super sweet and adorable boy who came into our care as a stray.",
-      "On arrival it was very clear to us that he hasn’t had much exposure to other dogs as he is reactive towards them and struggles when they are in close proximity. This is something we are working on so he feels more comfortable out on walks.",
-      "However, when he is in the company of humans, he is absolutely lovely and very cuddly. Tyga is a lurcher at heart and loves to run around and play in our paddock. He is a bit shy and lacks confidence, so he will need an experienced and patient owner to help him overcome his fears and become a more self-assured dog.  Tyga can currently be re-homed with confident teenagers aged 16+ but with improvements in his behaviour and the right family this could change.",
-      "Tyga will need to be the only pet within the home, including dogs, cats and small furies so he is able to settle and have full concentration.",
-      "Tyga will need 6ft fencing as a minimum requirement and the fences must be solid and sturdy so he can’t see through them or break through them. He will need a home that is dedicated to his training but also sensible with his handling. He will need to be kept on a lead forever when outside of his home and must not be let to run loose. He has begun gen-con training which he is responding really well to making walks more controlled and so he walks by your side.",
-      "Rest assured, our behavior team is dedicated to assisting any potential adopters with managing Tyga’s reactivity and boosting his confidence.",
-      "He has so much love to give to his new family and we hope he does not have to wait much longer!"
-    ]
+    "description": []
   }
 ]
